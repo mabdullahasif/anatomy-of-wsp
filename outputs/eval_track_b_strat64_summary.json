@@ -1,0 +1,11 @@
+{
+  "num_problems": 64,
+  "correct": 16,
+  "accuracy_pct": 25.0,
+  "boxed_rate_pct": 82.81,
+  "timeout_rate_pct": 17.19,
+  "loop_rate_pct": 17.19,
+  "think_close_rate_pct": 82.81,
+  "mean_gen_tokens": 805.7,
+  "max_new_tokens": 4096
+}

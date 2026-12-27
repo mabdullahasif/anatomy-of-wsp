@@ -1,0 +1,137 @@
+{
+  "base_temp06": {
+    "tag": "base_t06",
+    "num_problems": 16,
+    "correct": 0,
+    "accuracy_pct": 0.0,
+    "boxed_rate_pct": 12.5,
+    "timeout_rate_pct": 100.0,
+    "loop_rate_pct": 56.25,
+    "think_close_rate_pct": 0.0,
+    "mean_gen_tokens": 1536.0,
+    "total_gen_tokens": 24576,
+    "wall_sec": 172.2,
+    "tok_per_sec": 142.7,
+    "max_new_tokens": 1536,
+    "batch_size": 16,
+    "enable_thinking": true,
+    "do_sample": true,
+    "temperature": 0.6,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\diag_base_temp06.jsonl",
+    "by_level": {
+      "Level 5": {
+        "n": 7,
+        "correct": 0,
+        "timeout": 7,
+        "loop": 6,
+        "accuracy_pct": 0.0
+      },
+      "Level 4": {
+        "n": 3,
+        "correct": 0,
+        "timeout": 3,
+        "loop": 1,
+        "accuracy_pct": 0.0
+      },
+      "Level 3": {
+        "n": 4,
+        "correct": 0,
+        "timeout": 4,
+        "loop": 2,
+        "accuracy_pct": 0.0
+      },
+      "Level 1": {
+        "n": 1,
+        "correct": 0,
+        "timeout": 1,
+        "loop": 0,
+        "accuracy_pct": 0.0
+      },
+      "Level 2": {
+        "n": 1,
+        "correct": 0,
+        "timeout": 1,
+        "loop": 0,
+        "accuracy_pct": 0.0
+      }
+    }
+  },
+  "base_nothink": {
+    "tag": "base_nothink",
+    "num_problems": 16,
+    "correct": 3,
+    "accuracy_pct": 18.75,
+    "boxed_rate_pct": 37.5,
+    "timeout_rate_pct": 62.5,
+    "loop_rate_pct": 18.75,
+    "think_close_rate_pct": 0.0,
+    "mean_gen_tokens": 1236.6,
+    "total_gen_tokens": 19786,
+    "wall_sec": 132.64,
+    "tok_per_sec": 149.2,
+    "max_new_tokens": 1536,
+    "batch_size": 16,
+    "enable_thinking": false,
+    "do_sample": false,
+    "temperature": 0.0,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\diag_base_nothink.jsonl",
+    "by_level": {
+      "Level 5": {
+        "n": 7,
+        "correct": 1,
+        "timeout": 5,
+        "loop": 2,
+        "accuracy_pct": 14.29
+      },
+      "Level 4": {
+        "n": 3,
+        "correct": 1,
+        "timeout": 1,
+        "loop": 0,
+        "accuracy_pct": 33.33
+      },
+      "Level 3": {
+        "n": 4,
+        "correct": 0,
+        "timeout": 3,
+        "loop": 1,
+        "accuracy_pct": 0.0
+      },
+      "Level 1": {
+        "n": 1,
+        "correct": 0,
+        "timeout": 1,
+        "loop": 0,
+        "accuracy_pct": 0.0
+      },
+      "Level 2": {
+        "n": 1,
+        "correct": 1,
+        "timeout": 0,
+        "loop": 0,
+        "accuracy_pct": 100.0
+      }
+    }
+  },
+  "patches": [
+    {
+      "name": "15_19_proj_dlm_a2.5",
+      "mode": "proj_dlm",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 2.5,
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "acc_pct": 6.25,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 75.0,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 170.63
+    }
+  ]
+}

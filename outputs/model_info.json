@@ -1,0 +1,138 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "loader_class": "AutoModelForImageTextToText",
+  "model_type": "qwen3_5",
+  "architectures": [
+    "qwen3_5forconditionalgeneration"
+  ],
+  "layers_path": "model.language_model.layers",
+  "num_layers": 24,
+  "total_params": 852985920,
+  "text_backbone_params": 752393024,
+  "dtype": "torch.bfloat16",
+  "vram_allocated_mb": 1656.09,
+  "layer_types": [
+    "linear_attn",
+    "linear_attn",
+    "linear_attn",
+    "full_attn",
+    "linear_attn",
+    "linear_attn",
+    "linear_attn",
+    "full_attn",
+    "linear_attn",
+    "linear_attn",
+    "linear_attn",
+    "full_attn",
+    "linear_attn",
+    "linear_attn",
+    "linear_attn",
+    "full_attn",
+    "linear_attn",
+    "linear_attn",
+    "linear_attn",
+    "full_attn",
+    "linear_attn",
+    "linear_attn",
+    "linear_attn",
+    "full_attn"
+  ],
+  "down_proj_shapes": [
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ],
+    [
+      1024,
+      3584
+    ]
+  ]
+}

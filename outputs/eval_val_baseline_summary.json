@@ -1,0 +1,57 @@
+{
+  "tag": "val_baseline",
+  "num_problems": 48,
+  "correct": 0,
+  "accuracy_pct": 0.0,
+  "boxed_rate_pct": 8.33,
+  "timeout_rate_pct": 100.0,
+  "loop_rate_pct": 89.58,
+  "think_close_rate_pct": 0.0,
+  "mean_gen_tokens": 2048.0,
+  "total_gen_tokens": 98304,
+  "wall_sec": 500.46,
+  "tok_per_sec": 196.4,
+  "max_new_tokens": 2048,
+  "batch_size": 32,
+  "enable_thinking": true,
+  "do_sample": false,
+  "temperature": 0.0,
+  "jsonl_path": "E:\\wsp-rtx5060\\outputs\\eval_val_baseline.jsonl",
+  "by_level": {
+    "Level 5": {
+      "n": 16,
+      "correct": 0,
+      "timeout": 16,
+      "loop": 16,
+      "accuracy_pct": 0.0
+    },
+    "Level 4": {
+      "n": 11,
+      "correct": 0,
+      "timeout": 11,
+      "loop": 10,
+      "accuracy_pct": 0.0
+    },
+    "Level 3": {
+      "n": 10,
+      "correct": 0,
+      "timeout": 10,
+      "loop": 10,
+      "accuracy_pct": 0.0
+    },
+    "Level 1": {
+      "n": 1,
+      "correct": 0,
+      "timeout": 1,
+      "loop": 1,
+      "accuracy_pct": 0.0
+    },
+    "Level 2": {
+      "n": 10,
+      "correct": 0,
+      "timeout": 10,
+      "loop": 6,
+      "accuracy_pct": 0.0
+    }
+  }
+}

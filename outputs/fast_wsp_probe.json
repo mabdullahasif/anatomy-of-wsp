@@ -1,0 +1,44 @@
+[
+  {
+    "name": "diag_15_19_all_r1_a1.0",
+    "layers": [
+      15,
+      19
+    ],
+    "top_k_cols": 3584,
+    "alpha": 1.0,
+    "rank": 1,
+    "col_selection": "all_cols",
+    "changed_params": 7340032,
+    "pct_total": 0.86051,
+    "pct_text": 0.97556,
+    "acc_pct": 0.0,
+    "boxed_pct": 12.5,
+    "timeout_pct": 100.0,
+    "loop_pct": 75.0,
+    "think_close_pct": 0.0,
+    "mean_tokens": 1536.0,
+    "wall_sec": 176.0
+  },
+  {
+    "name": "blog_15_19_k64_a1.0_r1_aw",
+    "layers": [
+      15,
+      19
+    ],
+    "top_k_cols": 64,
+    "alpha": 1.0,
+    "rank": 1,
+    "col_selection": "act_weighted",
+    "changed_params": 131072,
+    "pct_total": 0.01537,
+    "pct_text": 0.01742,
+    "acc_pct": 0.0,
+    "boxed_pct": 6.25,
+    "timeout_pct": 100.0,
+    "loop_pct": 81.25,
+    "think_close_pct": 0.0,
+    "mean_tokens": 1536.0,
+    "wall_sec": 192.86
+  }
+]

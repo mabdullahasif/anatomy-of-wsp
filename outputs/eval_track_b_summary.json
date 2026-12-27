@@ -1,0 +1,57 @@
+{
+  "tag": "track_b_4096",
+  "num_problems": 500,
+  "correct": 99,
+  "accuracy_pct": 19.8,
+  "boxed_rate_pct": 84.8,
+  "timeout_rate_pct": 15.2,
+  "loop_rate_pct": 15.8,
+  "think_close_rate_pct": 84.8,
+  "mean_gen_tokens": 745.6,
+  "total_gen_tokens": 372813,
+  "wall_sec": 6823.1,
+  "tok_per_sec": 54.6,
+  "max_new_tokens": 4096,
+  "batch_size": 16,
+  "enable_thinking": true,
+  "do_sample": false,
+  "temperature": 0.0,
+  "jsonl_path": "E:\\wsp-rtx5060\\outputs\\eval_track_b.jsonl",
+  "by_level": {
+    "2": {
+      "n": 90,
+      "correct": 26,
+      "timeout": 5,
+      "loop": 5,
+      "accuracy_pct": 28.89
+    },
+    "5": {
+      "n": 134,
+      "correct": 13,
+      "timeout": 34,
+      "loop": 34,
+      "accuracy_pct": 9.7
+    },
+    "3": {
+      "n": 105,
+      "correct": 24,
+      "timeout": 10,
+      "loop": 11,
+      "accuracy_pct": 22.86
+    },
+    "4": {
+      "n": 128,
+      "correct": 13,
+      "timeout": 22,
+      "loop": 24,
+      "accuracy_pct": 10.16
+    },
+    "1": {
+      "n": 43,
+      "correct": 23,
+      "timeout": 5,
+      "loop": 5,
+      "accuracy_pct": 53.49
+    }
+  }
+}

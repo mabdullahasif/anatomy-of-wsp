@@ -1,0 +1,70 @@
+{
+  "out_name": "track_b_longcot",
+  "train_jsonl": "E:\\wsp-rtx5060\\data\\openr1_longcot_train.jsonl",
+  "train_samples": 1800,
+  "val_samples": 64,
+  "lora_r": 32,
+  "lora_alpha": 64,
+  "target_modules": [
+    "down_proj",
+    "gate_proj",
+    "in_proj_qkv",
+    "k_proj",
+    "o_proj",
+    "out_proj",
+    "q_proj",
+    "up_proj",
+    "v_proj"
+  ],
+  "epochs": 1,
+  "lr": 0.00015,
+  "max_seq_len": 2304,
+  "chunk_size": 512,
+  "init_val_loss": 0.5528,
+  "best_val_loss": 0.4414,
+  "train_wall_sec": 3084.0,
+  "peak_vram_mb": 3693.5,
+  "history": [
+    {
+      "step": 0,
+      "val_loss": 0.5528
+    },
+    {
+      "step": 22,
+      "epoch": 1,
+      "train_loss": 0.4369,
+      "val_loss": 0.4616
+    },
+    {
+      "step": 44,
+      "epoch": 1,
+      "train_loss": 0.4518,
+      "val_loss": 0.4511
+    },
+    {
+      "step": 66,
+      "epoch": 1,
+      "train_loss": 0.5035,
+      "val_loss": 0.4452
+    },
+    {
+      "step": 88,
+      "epoch": 1,
+      "train_loss": 0.4334,
+      "val_loss": 0.4427
+    },
+    {
+      "step": 110,
+      "epoch": 1,
+      "train_loss": 0.4034,
+      "val_loss": 0.4414
+    },
+    {
+      "step": 113,
+      "epoch": 1,
+      "train_loss": 0.4421,
+      "val_loss": 0.4414
+    }
+  ],
+  "merged_dir": "E:\\wsp-rtx5060\\outputs\\track_b_longcot\\merged"
+}

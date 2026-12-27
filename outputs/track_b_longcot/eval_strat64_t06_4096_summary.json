@@ -1,0 +1,57 @@
+{
+  "tag": "track_b_longcot_s64_t06",
+  "num_problems": 64,
+  "correct": 25,
+  "accuracy_pct": 39.06,
+  "boxed_rate_pct": 59.38,
+  "timeout_rate_pct": 43.75,
+  "loop_rate_pct": 62.5,
+  "think_close_rate_pct": 57.81,
+  "mean_gen_tokens": 2765.3,
+  "total_gen_tokens": 176977,
+  "wall_sec": 960.78,
+  "tok_per_sec": 184.2,
+  "max_new_tokens": 4096,
+  "batch_size": 16,
+  "enable_thinking": true,
+  "do_sample": true,
+  "temperature": 0.6,
+  "jsonl_path": "E:\\wsp-rtx5060\\outputs\\track_b_longcot\\eval_strat64_t06_4096.jsonl",
+  "by_level": {
+    "5": {
+      "n": 17,
+      "correct": 3,
+      "timeout": 11,
+      "loop": 14,
+      "accuracy_pct": 17.65
+    },
+    "3": {
+      "n": 13,
+      "correct": 8,
+      "timeout": 4,
+      "loop": 8,
+      "accuracy_pct": 61.54
+    },
+    "4": {
+      "n": 16,
+      "correct": 2,
+      "timeout": 9,
+      "loop": 12,
+      "accuracy_pct": 12.5
+    },
+    "2": {
+      "n": 12,
+      "correct": 7,
+      "timeout": 4,
+      "loop": 6,
+      "accuracy_pct": 58.33
+    },
+    "1": {
+      "n": 6,
+      "correct": 5,
+      "timeout": 0,
+      "loop": 0,
+      "accuracy_pct": 83.33
+    }
+  }
+}

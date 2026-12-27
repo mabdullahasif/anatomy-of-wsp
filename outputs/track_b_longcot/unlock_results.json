@@ -1,0 +1,194 @@
+{
+  "longcot_wsp10_4096": {
+    "tag": "longcot_wsp10",
+    "num_problems": 64,
+    "correct": 21,
+    "accuracy_pct": 32.81,
+    "boxed_rate_pct": 56.25,
+    "timeout_rate_pct": 46.88,
+    "loop_rate_pct": 60.94,
+    "think_close_rate_pct": 56.25,
+    "mean_gen_tokens": 2830.2,
+    "wall_sec": 1085.0,
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 1,
+        "timeout": 12,
+        "accuracy_pct": 5.88
+      },
+      "3": {
+        "n": 13,
+        "correct": 8,
+        "timeout": 2,
+        "accuracy_pct": 61.54
+      },
+      "4": {
+        "n": 16,
+        "correct": 1,
+        "timeout": 12,
+        "accuracy_pct": 6.25
+      },
+      "2": {
+        "n": 12,
+        "correct": 8,
+        "timeout": 1,
+        "accuracy_pct": 66.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 3,
+        "timeout": 3,
+        "accuracy_pct": 50.0
+      }
+    }
+  },
+  "longcot_rp108_4096": {
+    "tag": "longcot_rp108",
+    "num_problems": 64,
+    "correct": 26,
+    "accuracy_pct": 40.62,
+    "boxed_rate_pct": 67.19,
+    "timeout_rate_pct": 35.94,
+    "loop_rate_pct": 43.75,
+    "think_close_rate_pct": 65.62,
+    "mean_gen_tokens": 2704.0,
+    "wall_sec": 2682.1,
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.08,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 4,
+        "timeout": 8,
+        "accuracy_pct": 23.53
+      },
+      "3": {
+        "n": 13,
+        "correct": 8,
+        "timeout": 4,
+        "accuracy_pct": 61.54
+      },
+      "4": {
+        "n": 16,
+        "correct": 1,
+        "timeout": 10,
+        "accuracy_pct": 6.25
+      },
+      "2": {
+        "n": 12,
+        "correct": 9,
+        "timeout": 1,
+        "accuracy_pct": 75.0
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 0,
+        "accuracy_pct": 66.67
+      }
+    }
+  },
+  "longcot_wsp06_rp105_4096": {
+    "tag": "longcot_wsp06_rp105",
+    "num_problems": 64,
+    "correct": 24,
+    "accuracy_pct": 37.5,
+    "boxed_rate_pct": 64.06,
+    "timeout_rate_pct": 40.62,
+    "loop_rate_pct": 48.44,
+    "think_close_rate_pct": 64.06,
+    "mean_gen_tokens": 2685.2,
+    "wall_sec": 5481.0,
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.05,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 1,
+        "timeout": 13,
+        "accuracy_pct": 5.88
+      },
+      "3": {
+        "n": 13,
+        "correct": 6,
+        "timeout": 5,
+        "accuracy_pct": 46.15
+      },
+      "4": {
+        "n": 16,
+        "correct": 5,
+        "timeout": 6,
+        "accuracy_pct": 31.25
+      },
+      "2": {
+        "n": 12,
+        "correct": 8,
+        "timeout": 2,
+        "accuracy_pct": 66.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 0,
+        "accuracy_pct": 66.67
+      }
+    }
+  },
+  "longcot_rp108_4096_8192": {
+    "tag": "longcot_rp108_4096_8192",
+    "num_problems": 64,
+    "correct": 23,
+    "accuracy_pct": 35.94,
+    "boxed_rate_pct": 76.56,
+    "timeout_rate_pct": 26.56,
+    "loop_rate_pct": 59.38,
+    "think_close_rate_pct": 76.56,
+    "mean_gen_tokens": 4378.7,
+    "wall_sec": 7076.9,
+    "max_new_tokens": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.08,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 3,
+        "timeout": 7,
+        "accuracy_pct": 17.65
+      },
+      "3": {
+        "n": 13,
+        "correct": 6,
+        "timeout": 3,
+        "accuracy_pct": 46.15
+      },
+      "4": {
+        "n": 16,
+        "correct": 2,
+        "timeout": 5,
+        "accuracy_pct": 12.5
+      },
+      "2": {
+        "n": 12,
+        "correct": 8,
+        "timeout": 2,
+        "accuracy_pct": 66.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 0,
+        "accuracy_pct": 66.67
+      }
+    }
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "best": {
+    "name": "15_19_vwait_a6_aw",
+    "vec_key": "v_wait_mlp",
+    "layers": [
+      15,
+      19
+    ],
+    "k_cols": 64,
+    "alpha": 6.0,
+    "col_mode": "act_weighted",
+    "changed_params": 131072,
+    "pct_total": 0.01537,
+    "pct_text": 0.01742,
+    "acc_pct": 6.25,
+    "boxed_pct": 6.25,
+    "timeout_pct": 93.75,
+    "loop_pct": 75.0,
+    "think_close_pct": 6.25,
+    "mean_tokens": 1524.4,
+    "wall_sec": 88.11
+  },
+  "results": [
+    {
+      "name": "15_19_dlm_a4_aw",
+      "vec_key": "d_lm_close",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 4.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 81.25,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 88.54
+    },
+    {
+      "name": "15_19_dlm_a6_aw",
+      "vec_key": "d_lm_close",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 87.5,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 79.58
+    },
+    {
+      "name": "15_19_dlm_a8_aw",
+      "vec_key": "d_lm_close",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 8.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 12.5,
+      "timeout_pct": 100.0,
+      "loop_pct": 81.25,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 88.45
+    },
+    {
+      "name": "15_19_dlm_a12_aw",
+      "vec_key": "d_lm_close",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 12.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 18.75,
+      "timeout_pct": 100.0,
+      "loop_pct": 87.5,
+      "think_close_pct": 6.25,
+      "mean_tokens": 1536.0,
+      "wall_sec": 89.58
+    },
+    {
+      "name": "15_19_dlm_a6_neg",
+      "vec_key": "d_lm_close",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "neg_only_aw",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 93.75,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 81.35
+    },
+    {
+      "name": "15_19_dlm_a6_wo",
+      "vec_key": "d_lm_close",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "weight_only",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 75.0,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 85.77
+    },
+    {
+      "name": "15_19_vmlp_a6_aw",
+      "vec_key": "v_loop_mlp",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 12.5,
+      "timeout_pct": 100.0,
+      "loop_pct": 87.5,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 88.19
+    },
+    {
+      "name": "15_19_vmlp_a10_aw",
+      "vec_key": "v_loop_mlp",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 10.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 87.5,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 89.83
+    },
+    {
+      "name": "15_19_vmlp_a6_wo",
+      "vec_key": "v_loop_mlp",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "weight_only",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 0.0,
+      "timeout_pct": 100.0,
+      "loop_pct": 87.5,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 78.38
+    },
+    {
+      "name": "15_19_vres_a6_aw",
+      "vec_key": "v_loop_res",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 0.0,
+      "boxed_pct": 0.0,
+      "timeout_pct": 100.0,
+      "loop_pct": 100.0,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 88.46
+    },
+    {
+      "name": "15_19_vwait_a6_aw",
+      "vec_key": "v_wait_mlp",
+      "layers": [
+        15,
+        19
+      ],
+      "k_cols": 64,
+      "alpha": 6.0,
+      "col_mode": "act_weighted",
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "pct_text": 0.01742,
+      "acc_pct": 6.25,
+      "boxed_pct": 6.25,
+      "timeout_pct": 93.75,
+      "loop_pct": 75.0,
+      "think_close_pct": 6.25,
+      "mean_tokens": 1524.4,
+      "wall_sec": 88.11
+    },
+    {
+      "name": "14_15_19_dlm_k42_a6",
+      "vec_key": "d_lm_close",
+      "layers": [
+        14,
+        15,
+        19
+      ],
+      "k_cols": 42,
+      "alpha": 6.0,
+      "col_mode": "act_weighted",
+      "changed_params": 129024,
+      "pct_total": 0.01513,
+      "pct_text": 0.01715,
+      "acc_pct": 0.0,
+      "boxed_pct": 6.25,
+      "timeout_pct": 100.0,
+      "loop_pct": 81.25,
+      "think_close_pct": 0.0,
+      "mean_tokens": 1536.0,
+      "wall_sec": 82.58
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Local Python virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Oversized merged model checkpoints (>1.6 GB each; exceed GitHub 100 MB limit)
+# Reproduce via src/train_lora_bf16.py and src/train_longcot_lora.py or merge from lora_adapter/
+outputs/track_b_merged/model*.safetensors
+outputs/track_b_merged/tokenizer.json
+outputs/track_b_longcot/merged/model*.safetensors
+outputs/track_b_longcot/tokenizer.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp

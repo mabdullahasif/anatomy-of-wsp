@@ -1,0 +1,583 @@
+{
+  "blog_reference": {
+    "baseline": 7.9,
+    "wsp_0grad": 48.1,
+    "edited_params": 131072,
+    "pct": 0.016
+  },
+  "local_base_s64_2048": {
+    "tag": "baseline_s64",
+    "num_problems": 64,
+    "correct": 2,
+    "accuracy_pct": 3.12,
+    "boxed_rate_pct": 10.94,
+    "timeout_rate_pct": 100.0,
+    "loop_rate_pct": 87.5,
+    "think_close_rate_pct": 0.0,
+    "mean_gen_tokens": 2048.0,
+    "total_gen_tokens": 131072,
+    "wall_sec": 459.45,
+    "tok_per_sec": 285.3,
+    "max_new_tokens": 2048,
+    "batch_size": 16,
+    "enable_thinking": true,
+    "do_sample": false,
+    "temperature": 0.0,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\eval_baseline_strat64.jsonl",
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 0,
+        "timeout": 17,
+        "loop": 15,
+        "accuracy_pct": 0.0
+      },
+      "3": {
+        "n": 13,
+        "correct": 1,
+        "timeout": 13,
+        "loop": 10,
+        "accuracy_pct": 7.69
+      },
+      "4": {
+        "n": 16,
+        "correct": 0,
+        "timeout": 16,
+        "loop": 16,
+        "accuracy_pct": 0.0
+      },
+      "2": {
+        "n": 12,
+        "correct": 1,
+        "timeout": 12,
+        "loop": 10,
+        "accuracy_pct": 8.33
+      },
+      "1": {
+        "n": 6,
+        "correct": 0,
+        "timeout": 6,
+        "loop": 5,
+        "accuracy_pct": 0.0
+      }
+    }
+  },
+  "track_a_wsp_s64_2048": {
+    "tag": "track_a_s64",
+    "num_problems": 64,
+    "correct": 3,
+    "accuracy_pct": 4.69,
+    "boxed_rate_pct": 7.81,
+    "timeout_rate_pct": 100.0,
+    "loop_rate_pct": 92.19,
+    "think_close_rate_pct": 0.0,
+    "mean_gen_tokens": 2048.0,
+    "total_gen_tokens": 131072,
+    "wall_sec": 460.82,
+    "tok_per_sec": 284.4,
+    "max_new_tokens": 2048,
+    "batch_size": 16,
+    "enable_thinking": true,
+    "do_sample": false,
+    "temperature": 0.0,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\eval_track_a_strat64.jsonl",
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 0,
+        "timeout": 17,
+        "loop": 17,
+        "accuracy_pct": 0.0
+      },
+      "3": {
+        "n": 13,
+        "correct": 0,
+        "timeout": 13,
+        "loop": 13,
+        "accuracy_pct": 0.0
+      },
+      "4": {
+        "n": 16,
+        "correct": 0,
+        "timeout": 16,
+        "loop": 15,
+        "accuracy_pct": 0.0
+      },
+      "2": {
+        "n": 12,
+        "correct": 2,
+        "timeout": 12,
+        "loop": 9,
+        "accuracy_pct": 16.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 1,
+        "timeout": 6,
+        "loop": 5,
+        "accuracy_pct": 16.67
+      }
+    }
+  },
+  "track_b_v1_terse_s64_4096": {
+    "num_problems": 64,
+    "correct": 16,
+    "accuracy_pct": 25.0,
+    "boxed_rate_pct": 82.81,
+    "timeout_rate_pct": 17.19,
+    "loop_rate_pct": 17.19,
+    "think_close_rate_pct": 82.81,
+    "mean_gen_tokens": 805.7,
+    "max_new_tokens": 4096
+  },
+  "track_b_v1_terse_full500_4096": {
+    "tag": "track_b_4096",
+    "num_problems": 500,
+    "correct": 99,
+    "accuracy_pct": 19.8,
+    "boxed_rate_pct": 84.8,
+    "timeout_rate_pct": 15.2,
+    "loop_rate_pct": 15.8,
+    "think_close_rate_pct": 84.8,
+    "mean_gen_tokens": 745.6,
+    "total_gen_tokens": 372813,
+    "wall_sec": 6823.1,
+    "tok_per_sec": 54.6,
+    "max_new_tokens": 4096,
+    "batch_size": 16,
+    "enable_thinking": true,
+    "do_sample": false,
+    "temperature": 0.0,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\eval_track_b.jsonl",
+    "by_level": {
+      "2": {
+        "n": 90,
+        "correct": 26,
+        "timeout": 5,
+        "loop": 5,
+        "accuracy_pct": 28.89
+      },
+      "5": {
+        "n": 134,
+        "correct": 13,
+        "timeout": 34,
+        "loop": 34,
+        "accuracy_pct": 9.7
+      },
+      "3": {
+        "n": 105,
+        "correct": 24,
+        "timeout": 10,
+        "loop": 11,
+        "accuracy_pct": 22.86
+      },
+      "4": {
+        "n": 128,
+        "correct": 13,
+        "timeout": 22,
+        "loop": 24,
+        "accuracy_pct": 10.16
+      },
+      "1": {
+        "n": 43,
+        "correct": 23,
+        "timeout": 5,
+        "loop": 5,
+        "accuracy_pct": 53.49
+      }
+    }
+  },
+  "track_b_v2_longcot_greedy_4096": {
+    "tag": "track_b_longcot_s64_g",
+    "num_problems": 64,
+    "correct": 20,
+    "accuracy_pct": 31.25,
+    "boxed_rate_pct": 35.94,
+    "timeout_rate_pct": 64.06,
+    "loop_rate_pct": 68.75,
+    "think_close_rate_pct": 35.94,
+    "mean_gen_tokens": 3152.8,
+    "total_gen_tokens": 201782,
+    "wall_sec": 899.41,
+    "tok_per_sec": 224.3,
+    "max_new_tokens": 4096,
+    "batch_size": 16,
+    "enable_thinking": true,
+    "do_sample": false,
+    "temperature": 0.0,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\track_b_longcot\\eval_strat64_greedy_4096.jsonl",
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 2,
+        "timeout": 14,
+        "loop": 16,
+        "accuracy_pct": 11.76
+      },
+      "3": {
+        "n": 13,
+        "correct": 7,
+        "timeout": 6,
+        "loop": 8,
+        "accuracy_pct": 53.85
+      },
+      "4": {
+        "n": 16,
+        "correct": 0,
+        "timeout": 15,
+        "loop": 14,
+        "accuracy_pct": 0.0
+      },
+      "2": {
+        "n": 12,
+        "correct": 7,
+        "timeout": 5,
+        "loop": 5,
+        "accuracy_pct": 58.33
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 1,
+        "loop": 1,
+        "accuracy_pct": 66.67
+      }
+    }
+  },
+  "track_b_v2_longcot_t06_4096": {
+    "tag": "track_b_longcot_s64_t06",
+    "num_problems": 64,
+    "correct": 25,
+    "accuracy_pct": 39.06,
+    "boxed_rate_pct": 59.38,
+    "timeout_rate_pct": 43.75,
+    "loop_rate_pct": 62.5,
+    "think_close_rate_pct": 57.81,
+    "mean_gen_tokens": 2765.3,
+    "total_gen_tokens": 176977,
+    "wall_sec": 960.78,
+    "tok_per_sec": 184.2,
+    "max_new_tokens": 4096,
+    "batch_size": 16,
+    "enable_thinking": true,
+    "do_sample": true,
+    "temperature": 0.6,
+    "jsonl_path": "E:\\wsp-rtx5060\\outputs\\track_b_longcot\\eval_strat64_t06_4096.jsonl",
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 3,
+        "timeout": 11,
+        "loop": 14,
+        "accuracy_pct": 17.65
+      },
+      "3": {
+        "n": 13,
+        "correct": 8,
+        "timeout": 4,
+        "loop": 8,
+        "accuracy_pct": 61.54
+      },
+      "4": {
+        "n": 16,
+        "correct": 2,
+        "timeout": 9,
+        "loop": 12,
+        "accuracy_pct": 12.5
+      },
+      "2": {
+        "n": 12,
+        "correct": 7,
+        "timeout": 4,
+        "loop": 6,
+        "accuracy_pct": 58.33
+      },
+      "1": {
+        "n": 6,
+        "correct": 5,
+        "timeout": 0,
+        "loop": 0,
+        "accuracy_pct": 83.33
+      }
+    }
+  },
+  "track_b_v2_longcot_wsp10_4096": {
+    "tag": "longcot_wsp10",
+    "num_problems": 64,
+    "correct": 21,
+    "accuracy_pct": 32.81,
+    "boxed_rate_pct": 56.25,
+    "timeout_rate_pct": 46.88,
+    "loop_rate_pct": 60.94,
+    "think_close_rate_pct": 56.25,
+    "mean_gen_tokens": 2830.2,
+    "wall_sec": 1085.0,
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.0,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 1,
+        "timeout": 12,
+        "accuracy_pct": 5.88
+      },
+      "3": {
+        "n": 13,
+        "correct": 8,
+        "timeout": 2,
+        "accuracy_pct": 61.54
+      },
+      "4": {
+        "n": 16,
+        "correct": 1,
+        "timeout": 12,
+        "accuracy_pct": 6.25
+      },
+      "2": {
+        "n": 12,
+        "correct": 8,
+        "timeout": 1,
+        "accuracy_pct": 66.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 3,
+        "timeout": 3,
+        "accuracy_pct": 50.0
+      }
+    }
+  },
+  "track_b_v2_longcot_wsp06_rp105_4096": {
+    "tag": "longcot_wsp06_rp105",
+    "num_problems": 64,
+    "correct": 24,
+    "accuracy_pct": 37.5,
+    "boxed_rate_pct": 64.06,
+    "timeout_rate_pct": 40.62,
+    "loop_rate_pct": 48.44,
+    "think_close_rate_pct": 64.06,
+    "mean_gen_tokens": 2685.2,
+    "wall_sec": 5481.0,
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.05,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 1,
+        "timeout": 13,
+        "accuracy_pct": 5.88
+      },
+      "3": {
+        "n": 13,
+        "correct": 6,
+        "timeout": 5,
+        "accuracy_pct": 46.15
+      },
+      "4": {
+        "n": 16,
+        "correct": 5,
+        "timeout": 6,
+        "accuracy_pct": 31.25
+      },
+      "2": {
+        "n": 12,
+        "correct": 8,
+        "timeout": 2,
+        "accuracy_pct": 66.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 0,
+        "accuracy_pct": 66.67
+      }
+    }
+  },
+  "track_b_v2_longcot_rp108_4096": {
+    "tag": "longcot_rp108",
+    "num_problems": 64,
+    "correct": 26,
+    "accuracy_pct": 40.62,
+    "boxed_rate_pct": 67.19,
+    "timeout_rate_pct": 35.94,
+    "loop_rate_pct": 43.75,
+    "think_close_rate_pct": 65.62,
+    "mean_gen_tokens": 2704.0,
+    "wall_sec": 2682.1,
+    "max_new_tokens": 4096,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.08,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 4,
+        "timeout": 8,
+        "accuracy_pct": 23.53
+      },
+      "3": {
+        "n": 13,
+        "correct": 8,
+        "timeout": 4,
+        "accuracy_pct": 61.54
+      },
+      "4": {
+        "n": 16,
+        "correct": 1,
+        "timeout": 10,
+        "accuracy_pct": 6.25
+      },
+      "2": {
+        "n": 12,
+        "correct": 9,
+        "timeout": 1,
+        "accuracy_pct": 75.0
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 0,
+        "accuracy_pct": 66.67
+      }
+    }
+  },
+  "track_b_v2_longcot_rp108_8192": {
+    "tag": "longcot_rp108_4096_8192",
+    "num_problems": 64,
+    "correct": 23,
+    "accuracy_pct": 35.94,
+    "boxed_rate_pct": 76.56,
+    "timeout_rate_pct": 26.56,
+    "loop_rate_pct": 59.38,
+    "think_close_rate_pct": 76.56,
+    "mean_gen_tokens": 4378.7,
+    "wall_sec": 7076.9,
+    "max_new_tokens": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "repetition_penalty": 1.08,
+    "by_level": {
+      "5": {
+        "n": 17,
+        "correct": 3,
+        "timeout": 7,
+        "accuracy_pct": 17.65
+      },
+      "3": {
+        "n": 13,
+        "correct": 6,
+        "timeout": 3,
+        "accuracy_pct": 46.15
+      },
+      "4": {
+        "n": 16,
+        "correct": 2,
+        "timeout": 5,
+        "accuracy_pct": 12.5
+      },
+      "2": {
+        "n": 12,
+        "correct": 8,
+        "timeout": 2,
+        "accuracy_pct": 66.67
+      },
+      "1": {
+        "n": 6,
+        "correct": 4,
+        "timeout": 0,
+        "accuracy_pct": 66.67
+      }
+    }
+  },
+  "finished_only_accuracy": {
+    "longcot_t06_4096": {
+      "correct": 24,
+      "finished": 36,
+      "pct": 66.67
+    },
+    "longcot_rp108_4096": {
+      "correct": 26,
+      "finished": 41,
+      "pct": 63.41
+    },
+    "longcot_rp108_8192": {
+      "correct": 22,
+      "finished": 47,
+      "pct": 46.81
+    }
+  },
+  "longcot_train_summary": {
+    "out_name": "track_b_longcot",
+    "train_jsonl": "E:\\wsp-rtx5060\\data\\openr1_longcot_train.jsonl",
+    "train_samples": 1800,
+    "val_samples": 64,
+    "lora_r": 32,
+    "lora_alpha": 64,
+    "target_modules": [
+      "down_proj",
+      "gate_proj",
+      "in_proj_qkv",
+      "k_proj",
+      "o_proj",
+      "out_proj",
+      "q_proj",
+      "up_proj",
+      "v_proj"
+    ],
+    "epochs": 1,
+    "lr": 0.00015,
+    "max_seq_len": 2304,
+    "chunk_size": 512,
+    "init_val_loss": 0.5528,
+    "best_val_loss": 0.4414,
+    "train_wall_sec": 3084.0,
+    "peak_vram_mb": 3693.5,
+    "history": [
+      {
+        "step": 0,
+        "val_loss": 0.5528
+      },
+      {
+        "step": 22,
+        "epoch": 1,
+        "train_loss": 0.4369,
+        "val_loss": 0.4616
+      },
+      {
+        "step": 44,
+        "epoch": 1,
+        "train_loss": 0.4518,
+        "val_loss": 0.4511
+      },
+      {
+        "step": 66,
+        "epoch": 1,
+        "train_loss": 0.5035,
+        "val_loss": 0.4452
+      },
+      {
+        "step": 88,
+        "epoch": 1,
+        "train_loss": 0.4334,
+        "val_loss": 0.4427
+      },
+      {
+        "step": 110,
+        "epoch": 1,
+        "train_loss": 0.4034,
+        "val_loss": 0.4414
+      },
+      {
+        "step": 113,
+        "epoch": 1,
+        "train_loss": 0.4421,
+        "val_loss": 0.4414
+      }
+    ],
+    "merged_dir": "E:\\wsp-rtx5060\\outputs\\track_b_longcot\\merged"
+  }
+}

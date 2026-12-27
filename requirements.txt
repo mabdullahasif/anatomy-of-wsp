@@ -1,0 +1,16 @@
+# Installed in E:\wsp-rtx5060\.venv (Python 3.14.3, CUDA 13.0 / Blackwell sm_120)
+# Install PyTorch CUDA first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+torch>=2.14.0
+transformers>=4.55
+datasets>=3.0
+accelerate>=1.0
+peft>=0.14
+safetensors>=0.4
+sympy>=1.13
+numpy>=2.0
+scipy>=1.14
+scikit-learn>=1.5
+matplotlib>=3.9
+pillow>=10.0
+tqdm>=4.66
