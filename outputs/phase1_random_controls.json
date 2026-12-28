@@ -1,0 +1,370 @@
+{
+  "target_patch": {
+    "path": "E:\\wsp-rtx5060\\outputs\\wsp_patch.safetensors",
+    "per_layer": {
+      "15": {
+        "nz": 65213,
+        "frob": 1.228727,
+        "k": 64
+      },
+      "19": {
+        "nz": 65311,
+        "frob": 1.254263,
+        "k": 64
+      }
+    },
+    "total_nz": 130524,
+    "total_frob": 1.755832
+  },
+  "reference_true_wsp_probe16": {
+    "name": "15_19_vwait_a6_aw",
+    "accuracy_pct": 6.25,
+    "timeout_rate_pct": 93.75,
+    "loop_rate_pct": 75.0,
+    "think_close_rate_pct": 6.25,
+    "boxed_rate_pct": 6.25,
+    "note": "From outputs/alpha_sweep_results.json (exact same valprobe_0..15, 1536 tok, greedy)"
+  },
+  "runs": {
+    "random_direction": [
+      {
+        "seed": 42,
+        "patch_meta": {
+          "control_kind": "random_direction",
+          "seed": 42,
+          "total_nz": 128295,
+          "total_frob": 1.755788,
+          "per_layer": {
+            "15": {
+              "target_k": 64,
+              "actual_nz": 64207,
+              "target_frob": 1.228727,
+              "actual_frob": 1.228682,
+              "ortho_cos_with_vwait": 0.0
+            },
+            "19": {
+              "target_k": 64,
+              "actual_nz": 64088,
+              "target_frob": 1.254263,
+              "actual_frob": 1.254246,
+              "ortho_cos_with_vwait": -0.0
+            }
+          }
+        },
+        "metrics": {
+          "n": 16,
+          "accuracy_pct": 0.0,
+          "timeout_rate_pct": 100.0,
+          "loop_rate_pct": 87.5,
+          "think_close_rate_pct": 0.0,
+          "boxed_rate_pct": 0.0,
+          "mean_max_ngram_repeat": 17.88,
+          "mean_gen_tokens": 1536.0,
+          "jsonl": "E:\\wsp-rtx5060\\outputs\\phase1_logs\\random_direction_s42.jsonl",
+          "wall_sec": 333.6
+        }
+      },
+      {
+        "seed": 43,
+        "patch_meta": {
+          "control_kind": "random_direction",
+          "seed": 43,
+          "total_nz": 129472,
+          "total_frob": 1.755871,
+          "per_layer": {
+            "15": {
+              "target_k": 64,
+              "actual_nz": 64490,
+              "target_frob": 1.228727,
+              "actual_frob": 1.228753,
+              "ortho_cos_with_vwait": -0.0
+            },
+            "19": {
+              "target_k": 64,
+              "actual_nz": 64982,
+              "target_frob": 1.254263,
+              "actual_frob": 1.254293,
+              "ortho_cos_with_vwait": -0.0
+            }
+          }
+        },
+        "metrics": {
+          "n": 16,
+          "accuracy_pct": 0.0,
+          "timeout_rate_pct": 100.0,
+          "loop_rate_pct": 87.5,
+          "think_close_rate_pct": 0.0,
+          "boxed_rate_pct": 0.0,
+          "mean_max_ngram_repeat": 19.75,
+          "mean_gen_tokens": 1536.0,
+          "jsonl": "E:\\wsp-rtx5060\\outputs\\phase1_logs\\random_direction_s43.jsonl",
+          "wall_sec": 262.9
+        }
+      },
+      {
+        "seed": 44,
+        "patch_meta": {
+          "control_kind": "random_direction",
+          "seed": 44,
+          "total_nz": 130249,
+          "total_frob": 1.755829,
+          "per_layer": {
+            "15": {
+              "target_k": 64,
+              "actual_nz": 65115,
+              "target_frob": 1.228727,
+              "actual_frob": 1.228754,
+              "ortho_cos_with_vwait": -0.0
+            },
+            "19": {
+              "target_k": 64,
+              "actual_nz": 65134,
+              "target_frob": 1.254263,
+              "actual_frob": 1.254233,
+              "ortho_cos_with_vwait": -0.0
+            }
+          }
+        },
+        "metrics": {
+          "n": 16,
+          "accuracy_pct": 0.0,
+          "timeout_rate_pct": 100.0,
+          "loop_rate_pct": 81.25,
+          "think_close_rate_pct": 0.0,
+          "boxed_rate_pct": 0.0,
+          "mean_max_ngram_repeat": 20.88,
+          "mean_gen_tokens": 1536.0,
+          "jsonl": "E:\\wsp-rtx5060\\outputs\\phase1_logs\\random_direction_s44.jsonl",
+          "wall_sec": 193.4
+        }
+      }
+    ],
+    "random_column": [
+      {
+        "seed": 42,
+        "patch_meta": {
+          "control_kind": "random_column",
+          "seed": 42,
+          "total_nz": 128731,
+          "total_frob": 1.755856,
+          "per_layer": {
+            "15": {
+              "target_k": 64,
+              "actual_nz": 64247,
+              "target_frob": 1.228727,
+              "actual_frob": 1.228761,
+              "ortho_cos_with_vwait": 1.0
+            },
+            "19": {
+              "target_k": 64,
+              "actual_nz": 64484,
+              "target_frob": 1.254263,
+              "actual_frob": 1.254263,
+              "ortho_cos_with_vwait": 1.0
+            }
+          }
+        },
+        "metrics": {
+          "n": 16,
+          "accuracy_pct": 0.0,
+          "timeout_rate_pct": 100.0,
+          "loop_rate_pct": 81.25,
+          "think_close_rate_pct": 0.0,
+          "boxed_rate_pct": 0.0,
+          "mean_max_ngram_repeat": 11.56,
+          "mean_gen_tokens": 1536.0,
+          "jsonl": "E:\\wsp-rtx5060\\outputs\\phase1_logs\\random_column_s42.jsonl",
+          "wall_sec": 238.7
+        }
+      },
+      {
+        "seed": 43,
+        "patch_meta": {
+          "control_kind": "random_column",
+          "seed": 43,
+          "total_nz": 129409,
+          "total_frob": 1.755816,
+          "per_layer": {
+            "15": {
+              "target_k": 64,
+              "actual_nz": 64609,
+              "target_frob": 1.228727,
+              "actual_frob": 1.228737,
+              "ortho_cos_with_vwait": 1.0
+            },
+            "19": {
+              "target_k": 64,
+              "actual_nz": 64800,
+              "target_frob": 1.254263,
+              "actual_frob": 1.25423,
+              "ortho_cos_with_vwait": 1.0
+            }
+          }
+        },
+        "metrics": {
+          "n": 16,
+          "accuracy_pct": 0.0,
+          "timeout_rate_pct": 100.0,
+          "loop_rate_pct": 100.0,
+          "think_close_rate_pct": 0.0,
+          "boxed_rate_pct": 0.0,
+          "mean_max_ngram_repeat": 9.88,
+          "mean_gen_tokens": 1536.0,
+          "jsonl": "E:\\wsp-rtx5060\\outputs\\phase1_logs\\random_column_s43.jsonl",
+          "wall_sec": 250.3
+        }
+      },
+      {
+        "seed": 44,
+        "patch_meta": {
+          "control_kind": "random_column",
+          "seed": 44,
+          "total_nz": 129478,
+          "total_frob": 1.755871,
+          "per_layer": {
+            "15": {
+              "target_k": 64,
+              "actual_nz": 64526,
+              "target_frob": 1.228727,
+              "actual_frob": 1.228771,
+              "ortho_cos_with_vwait": 1.0
+            },
+            "19": {
+              "target_k": 64,
+              "actual_nz": 64952,
+              "target_frob": 1.254263,
+              "actual_frob": 1.254274,
+              "ortho_cos_with_vwait": 1.0
+            }
+          }
+        },
+        "metrics": {
+          "n": 16,
+          "accuracy_pct": 0.0,
+          "timeout_rate_pct": 100.0,
+          "loop_rate_pct": 87.5,
+          "think_close_rate_pct": 0.0,
+          "boxed_rate_pct": 0.0,
+          "mean_max_ngram_repeat": 13.56,
+          "mean_gen_tokens": 1536.0,
+          "jsonl": "E:\\wsp-rtx5060\\outputs\\phase1_logs\\random_column_s44.jsonl",
+          "wall_sec": 238.4
+        }
+      }
+    ]
+  },
+  "aggregates": {
+    "random_direction": {
+      "accuracy_pct": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "timeout_rate_pct": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "values": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "loop_rate_pct": {
+        "mean": 85.42,
+        "sd": 3.61,
+        "values": [
+          87.5,
+          87.5,
+          81.25
+        ]
+      },
+      "think_close_rate_pct": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "boxed_rate_pct": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_max_ngram_repeat": {
+        "mean": 19.5,
+        "sd": 1.52,
+        "values": [
+          17.88,
+          19.75,
+          20.88
+        ]
+      }
+    },
+    "random_column": {
+      "accuracy_pct": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "timeout_rate_pct": {
+        "mean": 100.0,
+        "sd": 0.0,
+        "values": [
+          100.0,
+          100.0,
+          100.0
+        ]
+      },
+      "loop_rate_pct": {
+        "mean": 89.58,
+        "sd": 9.55,
+        "values": [
+          81.25,
+          100.0,
+          87.5
+        ]
+      },
+      "think_close_rate_pct": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "boxed_rate_pct": {
+        "mean": 0.0,
+        "sd": 0.0,
+        "values": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "mean_max_ngram_repeat": {
+        "mean": 11.67,
+        "sd": 1.84,
+        "values": [
+          11.56,
+          9.88,
+          13.56
+        ]
+      }
+    }
+  }
+}

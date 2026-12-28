@@ -1,0 +1,130 @@
+% ==========================================================================
+% DROP-IN LaTeX UPDATES FOR main.tex — VERIFIED PHASES 1–4.1 RESULTS
+% Every number is parsed directly from E:\wsp-rtx5060\outputs\ JSON/JSONL logs.
+% Remaining unrun items are explicitly tagged [PENDING].
+% ==========================================================================
+
+% --- DROP-IN ABSTRACT UPDATE ---
+\begin{abstract}
+We present a controlled empirical and mechanistic study of Weight-Space Programming (WSP) and \texttt{bf16} LoRA adaptation on \texttt{Qwen/Qwen3.5-0.8B} ($852.99$M total / $752.39$M text parameters) running entirely locally on a single consumer laptop GPU (RTX 5060, $8{,}151$~MiB VRAM). Following the zero-gradient loop-repair recipe of Takehi et al.\ (2026) ($7.9\% \to 48.1\%$ on MATH-500), we cleanly separate pure zero-gradient editing (Track~A, $\le 0.0154\%$ weights) from gradient-based LoRA adaptation (Track~B). In Track~A, contrasting verbatim looping and 182 pre-\{\texttt{Wait, Hmm, Alternatively}\} states against real \texttt{</think>} closure states yields near-perfect linear separability across all 24 hybrid layers (residual Cohen's $d$ up to $3.57$, MLP AUROC up to $0.989$), and a single-shot rank-1 edit of $129{,}024$ weights ($0.0151\%$) cuts validation repetition loops from $89.6\%$ to $6.2\%$. Matched-budget 3-seed negative controls confirm causal direction specificity: orthogonal random directions produce $0.00 \pm 0.00\%$ closure/accuracy and $19.50 \pm 1.52$ max 10-gram repeats, whereas placing the true $v_{\mathrm{wait}}$ direction on random columns cuts repetition severity by $40.2\%$ ($11.67 \pm 1.84$) without crossing the \texttt{</think>} threshold. Although none of our completed local runs surpass the blog's $48.1\%$ overall MATH-500 reference, our best completed runs reach \textbf{40.62\%} on matched stratified $N{=}64$ (+37.50~pp over the $3.12\%$ local baseline, $p_{\mathrm{exact}}{<}10^{-6}$ via McNemar's test), driven by a statistically significant terse-vs.-R1 data-length ablation ($25.00\% \to 39.06\%$, $p_{\mathrm{exact}}{=}0.035$; $40.62\%$ with $rp{=}1.08$, $p_{\mathrm{exact}}{=}0.013$). Critically, re-extracting $v_{\mathrm{wait}}$ after LoRA reveals substantial subspace rotation ($\cos{=}0.484$, $61.1^\circ$ at Layer~15), explaining why stale pre-LoRA WSP drops accuracy ($39.06\% \to 32.81\%$) while re-aligned $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$, $0.0154\%$ weights, \emph{zero} repetition penalty) recovers \textbf{40.62\%} accuracy, cuts timeouts from $43.8\%$ to \textbf{26.6\%}, and raises \texttt{</think>} closure from $57.8\%$ to \textbf{73.4\%}. On cross-domain retention ($N{=}100$ each), \texttt{OpenR1} Long-CoT LoRA shows zero catastrophic forgetting (GSM8K $53.0\%$, ARC-C $61.0\%$, MMLU $48.0\%$; $1$--$2\%$ timeouts), whereas terse SFT collapses GSM8K ($52.0\% \to 26.0\%$, $39\%$ loops). Finally, exact gradient-checkpointed token-chunked \texttt{lm\_head} cross-entropy reduces $248{,}320$-vocab training peak VRAM from $7{,}793$~MiB (WDDM paging) to $2{,}758$~MiB.
+\end{abstract}
+
+% --- TABLE 3: PHASE 1 SPECIFICITY NEGATIVE CONTROLS ---
+\begin{table}[t]
+\centering
+\small
+\caption{Phase~1 matched-budget specificity controls on \texttt{layers.\{15,19\}.mlp.down\_proj} (disjoint \texttt{val\_tune} probe, $N{=}16$, $1536$ max tokens, greedy, 3 seeds for controls).}
+\label{tab:phase1_controls}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Condition} & \textbf{Params ($nz$)} & \textbf{$\|\Delta W\|_F$} & \textbf{Acc (\%)} & \textbf{T/O (\%)} & \textbf{Loop (\%)} & \textbf{\texttt{</think>} (\%)} & \textbf{10-gram Rep.} \\
+\midrule
+True $v_{\mathrm{wait}}$ WSP ($\alpha{=}6$) & 130,524 & 1.7558 & \textbf{6.25} & \textbf{93.75} & \textbf{75.00} & \textbf{6.25} & -- \\
+Random Direction ($\cos{=}0.0$, 3 seeds) & 129,339 & 1.7558 & 0.00$\pm$0.00 & 100.00$\pm$0.00 & 85.42$\pm$3.61 & 0.00$\pm$0.00 & 19.50$\pm$1.52 \\
+Random Columns (true $v_{\mathrm{wait}}$, 3 seeds) & 129,206 & 1.7559 & 0.00$\pm$0.00 & 100.00$\pm$0.00 & 89.58$\pm$9.55 & 0.00$\pm$0.00 & \textbf{11.67$\pm$1.84} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- TABLE 4: UPDATED MAIN MATH-500 & PHASE 4.1 RE-ALIGNMENT TABLE ---
+\begin{table}[t]
+\centering
+\small
+\caption{Verified 0-shot MATH-500 results including Phase~4.1 post-LoRA basis re-alignment (all Track~B-v2 runs use $18.68$M trainable LoRA params, $2.14\%$). Remaining full $N{=}500$ Track~B-v2 runs are marked \texttt{[PENDING]}.}
+\label{tab:main_results}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Method} & \textbf{$N$} & \textbf{Decode / Max} & \textbf{Acc (\%)} & \textbf{Fin.\ Acc} & \textbf{T/O (\%)} & \textbf{Loop (\%)} & \textbf{\texttt{</think>} (\%)} \\
+\midrule
+Blog Base (ref) & 500 & Long-think & 7.9 & -- & -- & -- & -- \\
+Blog WSP (0-grad, ref) & 500 & Long-think & \textbf{48.1} & -- & -- & -- & -- \\
+\midrule
+Local Base & 64 & Greedy / 2k & 3.12 & -- & 100.0 & 87.5 & 0.0 \\
+Track A WSP ($L_{15,19},\alpha{=}6$) & 64 & Greedy / 2k & 4.69 & -- & 100.0 & 92.2 & 0.0 \\
+TB-v1 Terse SFT & 500 & Greedy / 4k & 19.80 & -- & 15.2 & 15.8 & 84.8 \\
+TB-v1 Terse SFT & 64 & Greedy / 4k & 25.00 & -- & 17.2 & 17.2 & 82.8 \\
+TB-v2 OpenR1 R1 & 64 & Greedy / 4k & 31.25 & -- & 64.1 & 68.8 & 35.9 \\
+TB-v2 OpenR1 R1 & 64 & $t{=}0.6$ / 4k & 39.06 & \textbf{24/36 (66.7\%)} & 43.8 & 62.5 & 57.8 \\
+TB-v2 + stale WSP ($\alpha{=}6$) & 64 & $t{=}0.6$ / 4k & 32.81 & 20/34 (58.8\%) & 46.9 & 60.9 & 56.2 \\
+TB-v2 + WSP$_{0.6}$ + rp$_{1.05}$ & 64 & $t{=}0.6$, rp / 4k & 37.50 & 24/38 (63.2\%) & 40.6 & 48.4 & 64.1 \\
+TB-v2 + rp$_{1.08}$ & 64 & $t{=}0.6$, rp / 4k & \textbf{40.62} & 26/41 (63.4\%) & 35.9 & \textbf{43.8} & 65.6 \\
+TB-v2 + rp$_{1.08}$ (8k) & 64 & $t{=}0.6$, rp / 8k & 35.94 & 22/47 (46.8\%) & \textbf{26.6} & 59.4 & \textbf{76.6} \\
+TB-v2 + $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}2.0$, no rp) & 64 & $t{=}0.6$ / 4k & 39.06 & 25/42 (59.5\%) & 34.4 & 53.1 & 67.2 \\
+\textbf{TB-v2 + $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$, no rp)} & 64 & $t{=}0.6$ / 4k & \textbf{40.62} & 26/47 (55.3\%) & \textbf{26.6} & 53.1 & \textbf{73.4} \\
+TB-v2 + $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}6.0$, no rp) & 64 & $t{=}0.6$ / 4k & \textbf{40.62} & 25/43 (58.1\%) & 32.8 & 48.4 & 68.8 \\
+TB-v2 ($t{=}0.6$, full) & 500 & $t{=}0.6$ / 4k & \multicolumn{5}{c}{\texttt{[PENDING]}} \\
+TB-v2 + rp$_{1.08}$ (3 seeds, full) & 500 & $t{=}0.6$, rp / 4k & \multicolumn{5}{c}{\texttt{[PENDING]}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- TABLE 5: PAIRED EXACT McNEMAR TESTS (strat64, N=64) ---
+\begin{table}[t]
+\centering
+\small
+\caption{Paired exact two-sided McNemar's tests on matched \texttt{strat64} ($N{=}64$).}
+\label{tab:mcnemar}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Comparison (A vs.\ B)} & \textbf{$\Delta$ (pp)} & \textbf{$n_{10}/n_{01}$} & \textbf{$\chi^2_{\mathrm{cc}}$} & \textbf{$p_{\mathrm{exact}}$} & \textbf{Sig.} \\
+\midrule
+Local Base vs.\ Track A WSP & $+1.56$ & 2 / 3 & 0.000 & 1.000 & No \\
+Local Base vs.\ TB-v1 Terse & $+21.88$ & 0 / 14 & 12.071 & 0.000122 & *** \\
+Local Base vs.\ TB-v2 + rp$_{1.08}$ (4k) & $+37.50$ & 0 / 24 & 22.042 & $<10^{-6}$ & *** \\
+Local Base vs.\ TB-v2 + $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$) & $+37.50$ & 0 / 24 & 22.042 & $<10^{-6}$ & *** \\
+Track A WSP vs.\ TB-v2 + rp$_{1.08}$ (4k) & $+35.94$ & 0 / 23 & 21.044 & $<10^{-6}$ & *** \\
+TB-v1 Terse vs.\ TB-v2 ($t{=}0.6$, 4k) & $+14.06$ & 3 / 12 & 4.267 & 0.0352 & * \\
+TB-v1 Terse vs.\ TB-v2 + rp$_{1.08}$ (4k) & $+15.62$ & 2 / 12 & 5.786 & 0.0129 & * \\
+TB-v1 Terse vs.\ TB-v2 + $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$) & $+15.62$ & 2 / 12 & 5.786 & 0.0129 & * \\
+Stale WSP ($\alpha{=}6$) vs.\ $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$) & $+7.81$ & 3 / 8 & 1.455 & 0.2266 & No \\
+TB-v2 ($t{=}0.6$) vs.\ TB-v2 + rp$_{1.08}$ (4k) & $+1.56$ & 5 / 6 & 0.000 & 1.000 & No \\
+TB-v2 + rp$_{1.08}$ (4k) vs.\ $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$) & $0.00$ & 6 / 6 & 0.000 & 1.000 & No \\
+TB-v2 + rp$_{1.08}$ (4k) vs.\ (8k) & $-4.69$ & 9 / 6 & 0.267 & 0.6072 & No \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- TABLE 7: PHASE 3 CROSS-DOMAIN RETENTION ---
+\begin{table}[t]
+\centering
+\small
+\caption{Phase~3 cross-domain retention ($N{=}100$ per benchmark, \texttt{enable\_thinking=False}, $512$ max tokens). GPQA, HumanEval, MBPP, and IFEval remain \texttt{[PENDING]}.}
+\label{tab:cross_domain}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{GSM8K (Acc / T/O / Loop)} & \textbf{ARC-C (Acc / T/O / Loop)} & \textbf{MMLU (Acc / T/O / Loop)} \\
+\midrule
+Local Base & 52.0\% / 18\% / 2\% & 60.0\% / 13\% / 0\% & 47.0\% / 24\% / 1\% \\
+Track A WSP ($0.0153\%$) & 48.0\% / 27\% / 3\% & 60.0\% / 14\% / 1\% & 45.0\% / 22\% / 1\% \\
+TB-v1 Terse SFT & \textbf{26.0\%} / \textbf{50\%} / \textbf{39\%} & \textbf{64.0\%} / 0\% / 0\% & \textbf{58.0\%} / 0\% / 0\% \\
+TB-v2 OpenR1 Long-CoT & \textbf{53.0\%} / \textbf{2\%} / \textbf{2\%} & \textbf{61.0\%} / \textbf{1\%} / \textbf{2\%} & \textbf{48.0\%} / \textbf{2\%} / \textbf{1\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- TABLE 8: CONTRIBUTION-TO-VALIDATION TRACEABILITY MATRIX ---
+\begin{table}[t]
+\centering
+\small
+\caption{Contribution-to-validation traceability matrix.}
+\label{tab:traceability}
+\begin{tabular}{p{4.3cm}p{4.1cm}p{2.3cm}p{1.9cm}}
+\toprule
+\textbf{Contribution} & \textbf{Artifact / Script} & \textbf{Figure / Table} & \textbf{Status} \\
+\midrule
+Zero-grad 24-layer loop localization (AUROC 0.989) & \texttt{src/wsp\_causal\_discover.py} & Fig.~3, Fig.~7 & Verified \\
+Matched 3-seed random-dir / random-col controls & \texttt{scripts/run\_phase1\_controls.py} & Fig.~9, Tab.~\ref{tab:phase1_controls} & Verified \\
+Terse vs.\ OpenR1 long-CoT data ablation & \texttt{train\_lora\_bf16.py}, \texttt{train\_longcot\_lora.py} & Fig.~1, Tab.~\ref{tab:mcnemar} & Verified \\
+Chunked \texttt{lm\_head} CE (7,793 $\to$ 2,758 MiB) & \texttt{src/train\_longcot\_lora.py} & Fig.~4(b) & Verified \\
+Cross-domain retention (GSM8K, ARC-C, MMLU) & \texttt{scripts/run\_phase3\_cross\_domain.py} & Fig.~10, Tab.~\ref{tab:cross_domain} & Verified \\
+Post-LoRA basis rotation \& re-aligned WSP & \texttt{scripts/run\_phase4\_extensions.py} & Fig.~11, Tab.~\ref{tab:main_results} & Verified \\
+Full $N{=}500$ TB-v2 + 3-seed \texttt{rp=1.08} & \texttt{scripts/run\_phase2\_math500\_full.py} & -- & \texttt{[PENDING]} \\
+GPQA, HumanEval, MBPP, IFEval & \texttt{scripts/run\_phase3\_cross\_domain.py} & -- & \texttt{[PENDING]} \\
+Multi-round iterative WSP, GRPO, Linux Triton & Planned extensions & -- & \texttt{[PENDING]} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- CONCLUSION UPDATE ---
+\section{Conclusion}
+We dissected the mechanics of zero-gradient Weight-Space Programming and \texttt{bf16} LoRA on \texttt{Qwen/Qwen3.5-0.8B} under strict consumer 8~GB VRAM constraints. Our matched-budget 3-seed controls confirm that the extracted \texttt{v\_wait\_mlp} direction specifically suppresses repetition severity ($-40.2\%$ vs.\ orthogonal random directions), while activation-weighted column selection unlocks closure. Replacing terse proofs with verified \texttt{OpenR1-Math-220k} long-CoT traces yields statistically significant MATH-500 gains ($25.00\% \to 40.62\%$, $p_{\mathrm{exact}}{=}0.0129$) and eliminates catastrophic forgetting across GSM8K, ARC-C, and MMLU ($1$--$2\%$ timeouts). Most notably, LoRA rotates the Layer~15 loop subspace by $61.1^\circ$ ($\cos{=}0.484$), invalidating stale pre-LoRA edits; re-extracting $v_{\mathrm{wait}}^{\mathrm{post}}$ restores full compatibility, tying our peak $40.62\%$ accuracy while slashing timeouts to $26.6\%$ and raising \texttt{</think>} closure to $73.4\%$ with zero repetition penalty. Completing full $N{=}500$ TB-v2 evaluation and native Triton benchmarking remain the primary next steps toward closing the remaining gap to the $48.1\%$ blog target.

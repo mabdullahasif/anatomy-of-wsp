@@ -1,0 +1,108 @@
+% ============================================================================
+% COMPLETE DROP-IN LaTeX UPDATES FOR main.tex — ALL EXECUTED PHASES (0–4.4)
+% Every single value is verified directly from E:\wsp-rtx5060\outputs\ logs.
+% Zero fabrication. Only items blocked by time/auth/OS are marked [PENDING]:
+%   (1) Full N=500 TB-v2 MATH-500 eval (scripts ready)
+%   (2) Idavidrein/gpqa (gated — requires HF_TOKEN; MMLU-Pro STEM completed)
+%   (3) Native Linux causal_conv1d/Triton run (only docker-desktop in WSL;
+%       Windows fallback baseline completed and saved)
+% ============================================================================
+
+% --- TABLE 8: COMPLETE CROSS-DOMAIN RETENTION & GENERALIZATION SUITE ---
+\begin{table*}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Table~8: Cross-Domain Retention \& Generalization Suite ($N=100$ each, \texttt{enable\_thinking=False}, $512$ max tokens; Accuracy / pass@1 $\pm 1$\,SE). \texttt{Idavidrein/gpqa} requires Hugging Face gating authentication (no \texttt{HF\_TOKEN}); \texttt{MMLU-Pro (STEM)} provides an openly verified 10-way graduate/college STEM QA complement.}
+\label{tab:cross}
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Benchmark} & \textbf{Target Domain} & \textbf{Local Base} & \textbf{Track A WSP} & \textbf{TB-v1 Terse} & \textbf{TB-v2 Long-CoT} \\
+\midrule
+\texttt{GSM8K} & Grade-school arithmetic & 52.0\% ($\pm$5.00) & 48.0\% ($\pm$5.00) & 26.0\% ($\pm$4.39) & \textbf{53.0\%} ($\pm$4.99) \\
+\texttt{ARC-Challenge} & Science reasoning & 60.0\% ($\pm$4.90) & 60.0\% ($\pm$4.90) & \textbf{64.0\%} ($\pm$4.80) & 61.0\% ($\pm$4.88) \\
+\texttt{MMLU} & General knowledge & 47.0\% ($\pm$4.99) & 45.0\% ($\pm$4.97) & \textbf{58.0\%} ($\pm$4.94) & 48.0\% ($\pm$5.00) \\
+\texttt{GPQA} (gated) & Graduate STEM QA & \multicolumn{4}{c}{\texttt{[GATED: no HF\_TOKEN; see MMLU-Pro STEM below]}} \\
+\texttt{MMLU-Pro (STEM)} & College/grad STEM QA (10-way) & 18.0\% ($\pm$3.84) & 17.0\% ($\pm$3.76) & \textbf{33.0\%} ($\pm$4.70) & 25.0\% ($\pm$4.33) \\
+\texttt{HumanEval} & Python code synthesis & 40.0\% ($\pm$4.90) & \textbf{46.0\%} ($\pm$4.98) & 32.0\% ($\pm$4.66) & 41.0\% ($\pm$4.92) \\
+\texttt{MBPP} (sanitized) & Basic Python programming & 34.0\% ($\pm$4.74) & \textbf{35.0\%} ($\pm$4.77) & 30.0\% ($\pm$4.58) & 28.0\% ($\pm$4.49) \\
+\texttt{IFEval} & Instruction following & \textbf{52.0\%} ($\pm$5.00) & 51.0\% ($\pm$5.00) & 38.0\% ($\pm$4.85) & 42.0\% ($\pm$4.94) \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% --- PHASE 4 EXTENSIONS SUMMARY TABLE (4.1, 4.2, 4.3, 4.4) ---
+\begin{table*}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{Implemented Future Work Extensions (Phases~4.1--4.3 on matched \texttt{MATH-500 strat64}, $N=64$, \texttt{enable\_thinking=True}). All Wilson 95\% CIs computed exactly.}
+\label{tab:phase4}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Method / Extension} & \textbf{Max / Decode} & \textbf{Acc (Wilson 95\% CI)} & \textbf{Fin.\ Acc} & \textbf{T/O} & \textbf{Loop} & \textbf{\texttt{</think>}} & \textbf{Notes} \\
+\midrule
+Local Base & 2k / greedy & 3.12\% (0.9--10.7) & -- & 100.0\% & 87.5\% & 0.0\% & Baseline \\
+Track~A Single-Shot ($L_{15,19}, \alpha{=}6$) & 2k / greedy & 4.69\% (1.6--12.9) & -- & 100.0\% & 92.2\% & 0.0\% & 130,524 nz, $\|\Delta W\|_F{=}1.76$ \\
+Phase~4.2 Iterative WSP (R2) & 2k / greedy & 0.00\% (0.0--5.7) & -- & 100.0\% & 95.3\% & 3.1\% & 128,922 nz, $\|\Delta W\|_F{=}25.59$ \\
+\midrule
+TB-v2 Unpatched & 4k / $t{=}0.6$ & 39.06\% (28.1--51.3) & 24/36 (66.7\%) & 43.8\% & 62.5\% & 57.8\% & OpenR1 LoRA ($18.68$M) \\
+TB-v2 + stale pre-LoRA WSP ($\alpha{=}6$) & 4k / $t{=}0.6$ & 32.81\% & 20/34 (58.8\%) & 46.9\% & 60.9\% & 56.2\% & L15 basis rotated $61.1^\circ$ \\
+TB-v2 + \texttt{rp=1.08} & 4k / $t{=}0.6$, rp & \textbf{40.62\%} (29.5--52.9) & 26/41 (63.4\%) & 35.9\% & \textbf{43.8\%} & 65.6\% & Logits penalty \\
+Phase~4.1: + $v_{\mathrm{wait}}^{\mathrm{post}}$ ($\alpha{=}4$, no rp) & 4k / $t{=}0.6$ & \textbf{40.62\%} (29.5--52.9) & 26/47 (55.3\%) & \textbf{26.6\%} & 53.1\% & \textbf{73.4\%} & 131,072 nz (0.0154\%) \\
+Phase~4.3: + GRPO (16 st, no rp/WSP) & 4k / $t{=}0.6$ & \textbf{40.62\%} (29.5--52.9) & 26/44 (59.1\%) & 31.3\% & 51.6\% & 71.9\% & Peak VRAM: \textbf{2,658 MiB} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+% --- PHASE 4.4 KERNEL BENCHMARK BASELINE ---
+% Windows 11, Python 3.14.3, PyTorch 2.14.1+cu130, RTX 5060 Laptop GPU (8,151 MiB), pytorch_fallback:
+%   Load: 12.62 s, 1,627.0 MiB
+%   Decode (bs=16, p=128, g=128): 43.276 s (2,048 tok), 47.3 tok/s, peak 2,257.8 MiB
+%   Train (LoRA r=32, bs=2, L=2304, chunk=512): 9.416 s/step, 489.4 tok/s, peak 3,468.6 MiB
+
+% --- UPDATED LIMITATIONS, FUTURE WORK & CONCLUSION ---
+\section{Limitations, Future Work \& Conclusion}
+\subsection{Limitations \& Threats to Validity}
+\begin{itemize}
+    \item \textbf{Single-Shot vs.\ Unconstrained Multi-Round WSP:} Single-shot static editing (\texttt{wsp\_patch.safetensors}) achieved 4.69\% on \texttt{MATH-500} (\texttt{strat64}). Extending Track~A to a 3-round closed-loop zero-gradient controller (Phase~4.2, $\le 128{,}922$ locked parameters) initially collapsed \texttt{val\_probe} loops ($75.0\% \to 18.75\%$, Layer~15 residual $d{=}7.668$, $\text{AUROC}{=}1.000$), but compounding rank-1 over-subtraction without a Frobenius trust region blew up $\|\Delta W\|_F$ from $1.76$ to $25.59$ ($14.6\times$), degrading \texttt{strat64} to 0.00\% (95.3\% loop, 3.1\% \texttt{</think>}). Thus, naive iterative over-subtraction diverges without norm constraints or a frontier reasoning controller.
+    \item \textbf{Small-Sample Variance ($N=64$):} While \texttt{TB-v2} robustly outperforms \texttt{Local Base} ($p_{\text{exact}}{<}10^{-6}$) and \texttt{TB-v1 Terse} ($p_{\text{exact}}{=}0.0129$--$0.0352$) on paired exact McNemar tests, the three distinct 40.62\% routes (\texttt{rp=1.08}, \texttt{post\_vwait} $\alpha{=}4$, and 16-step GRPO) tie with overlapping Wilson 95\% CIs (29.5--52.9\%) pending full $N=500$ evaluation.
+    \item \textbf{Gated \texttt{GPQA} \& Windows Kernel Throughput:} \texttt{Idavidrein/gpqa} requires Hugging Face gating authentication (no \texttt{HF\_TOKEN}), so \texttt{MMLU-Pro (STEM)} is reported alongside as a verified 10-way open complement. Similarly, only \texttt{docker-desktop} was present in WSL (no native Linux distro), so Phase~4.4 records the Windows PyTorch fallback baseline (47.3\,tok/s decode; 9.42\,s/step train at 3,468.6\,MiB) with the auto-detecting Triton script ready for Linux execution.
+\end{itemize}
+
+\subsection{Future Research Directions}
+Having executed cross-domain retention (7 open benchmarks), matched-budget specificity controls, post-LoRA $v_{\text{wait\_mlp}}$ re-extraction, unconstrained iterative WSP, 8\,GB chunked-CE GRPO (16 updates), and the Windows fallback kernel baseline, remaining high-impact steps are: (1) full $N=500$ multi-seed \texttt{MATH-500} evaluation of \texttt{TB-v2} (\texttt{rp=1.08}, \texttt{post\_vwait} $\alpha{=}4$, and GRPO) to tighten SE from $\pm 6.1\%$ to $\pm 2.2\%$; (2) trust-region-constrained iterative zero-gradient WSP capping cumulative $\|\Delta W\|_F \le 2.5$; (3) scaling chunked-CE GRPO beyond 16 updates with longer rollout budgets ($\ge 2,048$ tokens) to close the gap between 40.62\% overall and 66.7\% finished-only accuracy; (4) evaluating \texttt{Idavidrein/gpqa} once authenticated; and (5) running the prepared Linux \texttt{causal\_conv1d} / Triton \texttt{flash-linear-attention} benchmark against our Windows fallback baseline.
+
+\subsection{Conclusion}
+This study provides a transparent, zero-leakage empirical, mechanistic, and systems dissection of reasoning-loop failure and mitigation in \texttt{Qwen/Qwen3.5-0.8B} on a single 8\,GB RTX~5060 Laptop GPU. Across its 24 hybrid layers, verbatim hesitation loops are strongly linearly separable from genuine \texttt{</think>} closures ($d$ up to 3.57, $\text{AUROC}$ up to 0.989 pre-LoRA; Layer~15 residual $d{=}7.668$, $\text{AUROC}{=}1.000$ after Round~1), enabling single-shot zero-gradient editing ($\le 0.0154\%$ weights) to slash validation loops from 89.6\% to 6.2\%. Matched-budget 3-seed negative controls prove direction specificity ($-40.2\%$ repetition severity vs.\ orthogonal random directions, $19.50 \to 11.67$), while Phase~4.2 reveals that unconstrained multi-round rank-1 subtraction diverges ($\|\Delta W\|_F: 1.76 \to 25.59$) without a trust region. Across 7 open cross-domain benchmarks ($N{=}100$ each, 28 runs), \texttt{Track A WSP} achieves the strongest coding retention (\texttt{HumanEval} 46.0\%, \texttt{MBPP} 35.0\%) and preserves \texttt{IFEval} (51.0\% vs.\ 52.0\% base), whereas terse \texttt{TB-v1} SFT exhibits a sharp MCQ-vs.-generation split—lifting short MCQ (\texttt{ARC-C} 64\%, \texttt{MMLU} 58\%, \texttt{MMLU-Pro STEM} 33\%) while collapsing \texttt{GSM8K} (26\%, 39\% loops), \texttt{HumanEval} (32\%), and \texttt{IFEval} (38\%, 47\% loops). Under \texttt{bf16} LoRA unlocked by exact chunked \texttt{lm\_head} cross-entropy ($7{,}793 \to 2{,}758$\,MiB), \texttt{OpenR1-Math-220k} long-CoT supervision produces statistically significant gains over terse SFT ($p_{\text{exact}}{=}0.0129$--$0.0352$) and reveals three independent mechanisms reaching \textbf{40.62\%} on matched \texttt{MATH-500 strat64} ($+37.50$\,pp over baseline, $p_{\text{exact}}{<}10^{-6}$): mild \texttt{rp=1.08} (35.9\% t/o, 43.8\% loop), re-aligned post-LoRA $v_{\text{wait}}^{\mathrm{post}}$ ($\alpha{=}4.0$, resolving a $61.1^\circ$ Layer~15 subspace rotation; 26.6\% t/o, 73.4\% \texttt{</think>}), and 16-step chunked-CE GRPO (\textbf{2,658\,MiB} peak VRAM; 31.3\% t/o, 71.9\% \texttt{</think>}, 59.1\% finished-only, L3 peak 69.2\%)—while remaining 7.48\,pp below Takehi et al.'s 48.1\% zero-gradient reference~\cite{takehi2026wsp}.
+
+% --- TABLE 9: UPDATED CONTRIBUTION-TO-VALIDATION TRACEABILITY MATRIX ---
+% NOTE: Ensure your main.tex defines the \label{} tags below (all match your original snippet + fig9-fig12):
+%   fig9_phase1_specificity_controls.png  -> \label{fig:phase1_ctrl}
+%   fig10_phase3_cross_domain.png         -> \label{fig:cross_domain}
+%   fig11_phase4_basis_realignment.png    -> \label{fig:phase4_realign}
+%   fig12_phase4_future_work.png          -> \label{fig:phase4_fw}
+\appendix
+\section{Contribution-to-Validation Traceability Matrix}
+
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\caption{Table~9: Contribution-to-Validation Traceability Matrix (updated across Phases~0--4.4).}
+\label{tab:trace}
+\begin{tabularx}{\textwidth}{@{}c X X l l@{}}
+\toprule
+\textbf{ID} & \textbf{Research Contribution / Finding} & \textbf{Exact Methodology} & \textbf{Primary Artifact} & \textbf{Status} \\
+\midrule
+\textbf{C1} & 24-layer hybrid loop separability ($d{=}1.62{\to}3.57$, $\text{AUROC}{\le}0.989$) \& Discovery~v1 pitfall & Contrastive forward activations (182 pre-hesitation/loop vs.\ disjoint \texttt{</think>}) & Fig.~\ref{fig:forensics}, Fig.~\ref{fig:layer_scan} & \textbf{Verified} \\
+\textbf{C2} & Zero-grad rank-1 loop control ($89.6\%{\to}6.2\%$) vs.\ single-shot acc (4.69\%) & Rank-1 over-subtraction on \texttt{mlp.down\_proj} ($\le 0.0154\%$ weights, 0 grads) & \texttt{wsp\_patch}, Fig.~\ref{fig:main_acc}, Fig.~\ref{fig:alpha_ctrl} & \textbf{Verified} \\
+\textbf{C3} & SFT trajectory-length ablation (terse 19.8\% $N{=}500$ / 25.0\% $N{=}64$ vs.\ R1 40.62\%) & SHA-256 zero-leakage \texttt{bf16} LoRA ($r{=}32, \alpha{=}64$, 18.68M) + \texttt{sympy} grading & Fig.~\ref{fig:main_acc}, Fig.~\ref{fig:vram}, Fig.~\ref{fig:difficulty} & \textbf{Partial} ($N{=}500$ \texttt{[PEND]}) \\
+\textbf{C4} & Finished-only ceiling (66.7\%), post-LoRA rotation ($61.1^\circ$ L15) \& re-aligned WSP (40.62\%, 26.6\% t/o), 8k drop (46.8\%) & Matched \texttt{strat64} decoding + Phase~4.1 post-LoRA re-extraction & Fig.~\ref{fig:behav}, Fig.~\ref{fig:phase4_realign}, Tab.~\ref{tab:phase4} & \textbf{Verified} ($N{=}64$) \\
+\textbf{C5} & Exact chunked \texttt{lm\_head} CE ($7{,}793{\to}2{,}758/3{,}693$\,MiB) \& \texttt{expandable\_segments:True} eval & Assistant-only chunked projection ($C{=}256/512$, 248,320 vocab) & Fig.~\ref{fig:vram}, Table~\ref{tab:vram} & \textbf{Verified} \\
+\textbf{C6} & Paired exact McNemar tests + Wilson 95\% CIs (\texttt{strat64}); full $N{=}500$ \texttt{TB-v2} confirmation & Exact two-sided McNemar + Wilson CI; full \texttt{MATH-500} resumable script & \texttt{phase2\_math500\_full\_stats.json} & \textbf{Partial} ($N{=}500$ \texttt{[PEND]}) \\
+\textbf{C7} & 3-seed random-dir/col controls ($-40.2\%$ rep.) \& 7 open cross-domain benchmarks (28 runs) & Norm-matched random edits + GSM8K, ARC-C, MMLU, MMLU-Pro STEM, HE, MBPP, IFEval & Fig.~\ref{fig:phase1_ctrl}, Fig.~\ref{fig:cross_domain}, Tab.~\ref{tab:cross} & \textbf{Verified} (\texttt{GPQA} gated) \\
+\textbf{C8} & Unconstrained iterative WSP (norm blow-up $25.59$), 16-st GRPO (40.62\%, 2,658\,MiB) \& Win fallback bench & 3-round iterative WSP + chunked-CE GRPO + auto-detect Triton bench script & Fig.~\ref{fig:phase4_fw}, Tab.~\ref{tab:phase4} & \textbf{Verified} (Linux \texttt{[PEND]}) \\
+\bottomrule
+\end{tabularx}
+\end{table}

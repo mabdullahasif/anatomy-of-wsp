@@ -1,0 +1,353 @@
+{
+  "strat64_mcnemar_tests": [
+    {
+      "comparison": "strat64: Local Base vs Track A WSP",
+      "n_paired": 64,
+      "n11_both_ok": 0,
+      "n10_a_only": 2,
+      "n01_b_only": 3,
+      "n00_both_wrong": 59,
+      "acc_a_pct": 3.12,
+      "acc_b_pct": 4.69,
+      "delta_b_minus_a_pp": 1.56,
+      "chi2_cc": 0.0,
+      "p_chi2_cc": 1.0,
+      "p_exact": 1.0
+    },
+    {
+      "comparison": "strat64: Local Base vs TB-v1 Terse",
+      "n_paired": 64,
+      "n11_both_ok": 2,
+      "n10_a_only": 0,
+      "n01_b_only": 14,
+      "n00_both_wrong": 48,
+      "acc_a_pct": 3.12,
+      "acc_b_pct": 25.0,
+      "delta_b_minus_a_pp": 21.88,
+      "chi2_cc": 12.0714,
+      "p_chi2_cc": 0.000512,
+      "p_exact": 0.000122
+    },
+    {
+      "comparison": "strat64: Local Base vs TB-v2 + rp=1.08 (4k)",
+      "n_paired": 64,
+      "n11_both_ok": 2,
+      "n10_a_only": 0,
+      "n01_b_only": 24,
+      "n00_both_wrong": 38,
+      "acc_a_pct": 3.12,
+      "acc_b_pct": 40.62,
+      "delta_b_minus_a_pp": 37.5,
+      "chi2_cc": 22.0417,
+      "p_chi2_cc": 3e-06,
+      "p_exact": 0.0
+    },
+    {
+      "comparison": "strat64: Track A WSP vs TB-v2 + rp=1.08 (4k)",
+      "n_paired": 64,
+      "n11_both_ok": 3,
+      "n10_a_only": 0,
+      "n01_b_only": 23,
+      "n00_both_wrong": 38,
+      "acc_a_pct": 4.69,
+      "acc_b_pct": 40.62,
+      "delta_b_minus_a_pp": 35.94,
+      "chi2_cc": 21.0435,
+      "p_chi2_cc": 4e-06,
+      "p_exact": 0.0
+    },
+    {
+      "comparison": "strat64: TB-v1 Terse vs TB-v2 + rp=1.08 (4k)",
+      "n_paired": 64,
+      "n11_both_ok": 14,
+      "n10_a_only": 2,
+      "n01_b_only": 12,
+      "n00_both_wrong": 36,
+      "acc_a_pct": 25.0,
+      "acc_b_pct": 40.62,
+      "delta_b_minus_a_pp": 15.62,
+      "chi2_cc": 5.7857,
+      "p_chi2_cc": 0.016157,
+      "p_exact": 0.012939
+    },
+    {
+      "comparison": "strat64: TB-v1 Terse vs TB-v2 (t=0.6, 4k)",
+      "n_paired": 64,
+      "n11_both_ok": 13,
+      "n10_a_only": 3,
+      "n01_b_only": 12,
+      "n00_both_wrong": 36,
+      "acc_a_pct": 25.0,
+      "acc_b_pct": 39.06,
+      "delta_b_minus_a_pp": 14.06,
+      "chi2_cc": 4.2667,
+      "p_chi2_cc": 0.038867,
+      "p_exact": 0.035156
+    },
+    {
+      "comparison": "strat64: TB-v2 (t=0.6) vs TB-v2 + rp=1.08 (4k)",
+      "n_paired": 64,
+      "n11_both_ok": 20,
+      "n10_a_only": 5,
+      "n01_b_only": 6,
+      "n00_both_wrong": 33,
+      "acc_a_pct": 39.06,
+      "acc_b_pct": 40.62,
+      "delta_b_minus_a_pp": 1.56,
+      "chi2_cc": 0.0,
+      "p_chi2_cc": 1.0,
+      "p_exact": 1.0
+    },
+    {
+      "comparison": "strat64: TB-v2 (t=0.6) vs TB-v2 + wsp=1.0 (4k)",
+      "n_paired": 64,
+      "n11_both_ok": 17,
+      "n10_a_only": 8,
+      "n01_b_only": 4,
+      "n00_both_wrong": 35,
+      "acc_a_pct": 39.06,
+      "acc_b_pct": 32.81,
+      "delta_b_minus_a_pp": -6.25,
+      "chi2_cc": 0.75,
+      "p_chi2_cc": 0.386476,
+      "p_exact": 0.387695
+    },
+    {
+      "comparison": "strat64: TB-v2 (t=0.6) vs TB-v2 + wsp=0.6 + rp=1.05 (4k)",
+      "n_paired": 64,
+      "n11_both_ok": 18,
+      "n10_a_only": 7,
+      "n01_b_only": 6,
+      "n00_both_wrong": 33,
+      "acc_a_pct": 39.06,
+      "acc_b_pct": 37.5,
+      "delta_b_minus_a_pp": -1.56,
+      "chi2_cc": 0.0,
+      "p_chi2_cc": 1.0,
+      "p_exact": 1.0
+    },
+    {
+      "comparison": "strat64: TB-v2 + rp=1.08 (4k) vs (8k)",
+      "n_paired": 64,
+      "n11_both_ok": 17,
+      "n10_a_only": 9,
+      "n01_b_only": 6,
+      "n00_both_wrong": 32,
+      "acc_a_pct": 40.62,
+      "acc_b_pct": 35.94,
+      "delta_b_minus_a_pp": -4.69,
+      "chi2_cc": 0.2667,
+      "p_chi2_cc": 0.605577,
+      "p_exact": 0.607239
+    }
+  ],
+  "full500_runs": {},
+  "full500_mcnemar_tests": [],
+  "phase4_1_mcnemar_tests": [
+    {
+      "label": "strat64: Local Base vs TB-v2 + post_vwait \u03b1=4.0",
+      "n": 64,
+      "n10": 0,
+      "n01": 24,
+      "n11": 2,
+      "n00": 38,
+      "acc_a": 3.12,
+      "acc_b": 40.62,
+      "delta_pp": 37.5,
+      "chi2_cc": 22.0417,
+      "p_exact": 0.0
+    },
+    {
+      "label": "strat64: TB-v1 Terse vs TB-v2 + post_vwait \u03b1=4.0",
+      "n": 64,
+      "n10": 2,
+      "n01": 12,
+      "n11": 14,
+      "n00": 36,
+      "acc_a": 25.0,
+      "acc_b": 40.62,
+      "delta_pp": 15.62,
+      "chi2_cc": 5.7857,
+      "p_exact": 0.012939
+    },
+    {
+      "label": "strat64: Stale WSP (\u03b1=6) vs Re-aligned post_vwait (\u03b1=4.0)",
+      "n": 64,
+      "n10": 3,
+      "n01": 8,
+      "n11": 18,
+      "n00": 35,
+      "acc_a": 32.81,
+      "acc_b": 40.62,
+      "delta_pp": 7.81,
+      "chi2_cc": 1.4545,
+      "p_exact": 0.226562
+    },
+    {
+      "label": "strat64: TB-v2 unpatched vs + post_vwait (\u03b1=4.0)",
+      "n": 64,
+      "n10": 5,
+      "n01": 6,
+      "n11": 20,
+      "n00": 33,
+      "acc_a": 39.06,
+      "acc_b": 40.62,
+      "delta_pp": 1.56,
+      "chi2_cc": 0.0,
+      "p_exact": 1.0
+    },
+    {
+      "label": "strat64: TB-v2 + rp=1.08 vs + post_vwait (\u03b1=4.0, no rp)",
+      "n": 64,
+      "n10": 6,
+      "n01": 6,
+      "n11": 20,
+      "n00": 32,
+      "acc_a": 40.62,
+      "acc_b": 40.62,
+      "delta_pp": 0.0,
+      "chi2_cc": 0.0,
+      "p_exact": 1.0
+    },
+    {
+      "label": "strat64: Stale WSP (\u03b1=6) vs Re-aligned post_vwait (\u03b1=6.0)",
+      "n": 64,
+      "n10": 5,
+      "n01": 10,
+      "n11": 16,
+      "n00": 33,
+      "acc_a": 32.81,
+      "acc_b": 40.62,
+      "delta_pp": 7.81,
+      "chi2_cc": 1.0667,
+      "p_exact": 0.301758
+    }
+  ],
+  "phase4_2_4_3_mcnemar_tests": [
+    {
+      "label": "strat64: Local Base vs Track A Iterative WSP",
+      "n": 64,
+      "n10": 2,
+      "n01": 0,
+      "n11": 0,
+      "n00": 62,
+      "acc_a": 3.12,
+      "acc_b": 0.0,
+      "delta_pp": -3.12,
+      "chi2_cc": 0.5,
+      "p_exact": 0.5
+    },
+    {
+      "label": "strat64: Track A Single-Shot vs Iterative WSP",
+      "n": 64,
+      "n10": 3,
+      "n01": 0,
+      "n11": 0,
+      "n00": 61,
+      "acc_a": 4.69,
+      "acc_b": 0.0,
+      "delta_pp": -4.69,
+      "chi2_cc": 1.3333,
+      "p_exact": 0.25
+    },
+    {
+      "label": "strat64: Local Base vs TB-v2 GRPO (16 st)",
+      "n": 64,
+      "n10": 0,
+      "n01": 24,
+      "n11": 2,
+      "n00": 38,
+      "acc_a": 3.12,
+      "acc_b": 40.62,
+      "delta_pp": 37.5,
+      "chi2_cc": 22.0417,
+      "p_exact": 0.0
+    },
+    {
+      "label": "strat64: TB-v1 Terse vs TB-v2 GRPO (16 st)",
+      "n": 64,
+      "n10": 4,
+      "n01": 14,
+      "n11": 12,
+      "n00": 34,
+      "acc_a": 25.0,
+      "acc_b": 40.62,
+      "delta_pp": 15.62,
+      "chi2_cc": 4.5,
+      "p_exact": 0.030884
+    },
+    {
+      "label": "strat64: TB-v2 Unpatched vs TB-v2 GRPO (16 st)",
+      "n": 64,
+      "n10": 7,
+      "n01": 8,
+      "n11": 18,
+      "n00": 31,
+      "acc_a": 39.06,
+      "acc_b": 40.62,
+      "delta_pp": 1.56,
+      "chi2_cc": 0.0,
+      "p_exact": 1.0
+    },
+    {
+      "label": "strat64: TB-v2 + rp=1.08 vs TB-v2 GRPO (16 st)",
+      "n": 64,
+      "n10": 7,
+      "n01": 7,
+      "n11": 19,
+      "n00": 31,
+      "acc_a": 40.62,
+      "acc_b": 40.62,
+      "delta_pp": 0.0,
+      "chi2_cc": 0.0,
+      "p_exact": 1.0
+    },
+    {
+      "label": "strat64: TB-v2 + post_vwait a=4 vs TB-v2 GRPO (16 st)",
+      "n": 64,
+      "n10": 6,
+      "n01": 6,
+      "n11": 20,
+      "n00": 32,
+      "acc_a": 40.62,
+      "acc_b": 40.62,
+      "delta_pp": 0.0,
+      "chi2_cc": 0.0,
+      "p_exact": 1.0
+    }
+  ],
+  "wilson_95_cis_strat64": {
+    "local_base": [
+      0.86,
+      10.7
+    ],
+    "track_a_single": [
+      1.61,
+      12.9
+    ],
+    "track_a_iterative": [
+      0.0,
+      5.66
+    ],
+    "tb_v1_terse": [
+      16.01,
+      36.82
+    ],
+    "tb_v2_t06": [
+      28.06,
+      51.31
+    ],
+    "tb_v2_rp108": [
+      29.46,
+      52.85
+    ],
+    "tb_v2_post_vwait_a4": [
+      29.46,
+      52.85
+    ],
+    "tb_v2_grpo": [
+      29.46,
+      52.85
+    ]
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "cosine_shift_base_vs_post": {
+    "15": 0.4836,
+    "19": 0.6355,
+    "22": 0.7022,
+    "23": 0.8922
+  },
+  "post_layer_stats": [
+    {
+      "layer": 0,
+      "mlp_d": 2.537,
+      "mlp_auroc": 0.963
+    },
+    {
+      "layer": 1,
+      "mlp_d": 2.329,
+      "mlp_auroc": 0.943
+    },
+    {
+      "layer": 2,
+      "mlp_d": 2.831,
+      "mlp_auroc": 0.96
+    },
+    {
+      "layer": 3,
+      "mlp_d": 2.764,
+      "mlp_auroc": 0.964
+    },
+    {
+      "layer": 4,
+      "mlp_d": 2.778,
+      "mlp_auroc": 0.971
+    },
+    {
+      "layer": 5,
+      "mlp_d": 2.656,
+      "mlp_auroc": 0.961
+    },
+    {
+      "layer": 6,
+      "mlp_d": 2.488,
+      "mlp_auroc": 0.952
+    },
+    {
+      "layer": 7,
+      "mlp_d": 2.573,
+      "mlp_auroc": 0.953
+    },
+    {
+      "layer": 8,
+      "mlp_d": 3.014,
+      "mlp_auroc": 0.978
+    },
+    {
+      "layer": 9,
+      "mlp_d": 2.854,
+      "mlp_auroc": 0.967
+    },
+    {
+      "layer": 10,
+      "mlp_d": 2.75,
+      "mlp_auroc": 0.978
+    },
+    {
+      "layer": 11,
+      "mlp_d": 3.245,
+      "mlp_auroc": 0.978
+    },
+    {
+      "layer": 12,
+      "mlp_d": 3.135,
+      "mlp_auroc": 0.978
+    },
+    {
+      "layer": 13,
+      "mlp_d": 3.221,
+      "mlp_auroc": 0.98
+    },
+    {
+      "layer": 14,
+      "mlp_d": 3.366,
+      "mlp_auroc": 0.975
+    },
+    {
+      "layer": 15,
+      "mlp_d": 3.047,
+      "mlp_auroc": 0.988
+    },
+    {
+      "layer": 16,
+      "mlp_d": 3.135,
+      "mlp_auroc": 0.987
+    },
+    {
+      "layer": 17,
+      "mlp_d": 2.977,
+      "mlp_auroc": 0.979
+    },
+    {
+      "layer": 18,
+      "mlp_d": 2.98,
+      "mlp_auroc": 0.965
+    },
+    {
+      "layer": 19,
+      "mlp_d": 3.279,
+      "mlp_auroc": 0.978
+    },
+    {
+      "layer": 20,
+      "mlp_d": 2.77,
+      "mlp_auroc": 0.955
+    },
+    {
+      "layer": 21,
+      "mlp_d": 2.4,
+      "mlp_auroc": 0.967
+    },
+    {
+      "layer": 22,
+      "mlp_d": 3.086,
+      "mlp_auroc": 0.971
+    },
+    {
+      "layer": 23,
+      "mlp_d": 2.401,
+      "mlp_auroc": 0.947
+    }
+  ],
+  "strat64_sweep": [
+    {
+      "alpha": 2.0,
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "tag": "post_vwait_a2.0",
+      "num_problems": 64,
+      "correct": 25,
+      "accuracy_pct": 39.06,
+      "boxed_rate_pct": 67.19,
+      "timeout_rate_pct": 34.38,
+      "loop_rate_pct": 53.12,
+      "think_close_rate_pct": 67.19,
+      "mean_gen_tokens": 2553.4,
+      "total_gen_tokens": 163419,
+      "wall_sec": 2982.43,
+      "tok_per_sec": 54.8,
+      "max_new_tokens": 4096,
+      "batch_size": 16,
+      "enable_thinking": true,
+      "do_sample": true,
+      "temperature": 0.6,
+      "jsonl_path": "E:\\wsp-rtx5060\\outputs\\phase4_extensions\\tbv2_post_vwait_a2.0_s64.jsonl",
+      "by_level": {
+        "5": {
+          "n": 17,
+          "correct": 3,
+          "timeout": 8,
+          "loop": 12,
+          "accuracy_pct": 17.65
+        },
+        "3": {
+          "n": 13,
+          "correct": 8,
+          "timeout": 3,
+          "loop": 6,
+          "accuracy_pct": 61.54
+        },
+        "4": {
+          "n": 16,
+          "correct": 1,
+          "timeout": 9,
+          "loop": 13,
+          "accuracy_pct": 6.25
+        },
+        "2": {
+          "n": 12,
+          "correct": 9,
+          "timeout": 1,
+          "loop": 2,
+          "accuracy_pct": 75.0
+        },
+        "1": {
+          "n": 6,
+          "correct": 4,
+          "timeout": 1,
+          "loop": 1,
+          "accuracy_pct": 66.67
+        }
+      }
+    },
+    {
+      "alpha": 4.0,
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "tag": "post_vwait_a4.0",
+      "num_problems": 64,
+      "correct": 26,
+      "accuracy_pct": 40.62,
+      "boxed_rate_pct": 73.44,
+      "timeout_rate_pct": 26.56,
+      "loop_rate_pct": 53.12,
+      "think_close_rate_pct": 73.44,
+      "mean_gen_tokens": 2476.2,
+      "total_gen_tokens": 158474,
+      "wall_sec": 2444.06,
+      "tok_per_sec": 64.8,
+      "max_new_tokens": 4096,
+      "batch_size": 16,
+      "enable_thinking": true,
+      "do_sample": true,
+      "temperature": 0.6,
+      "jsonl_path": "E:\\wsp-rtx5060\\outputs\\phase4_extensions\\tbv2_post_vwait_a4.0_s64.jsonl",
+      "by_level": {
+        "5": {
+          "n": 17,
+          "correct": 1,
+          "timeout": 8,
+          "loop": 14,
+          "accuracy_pct": 5.88
+        },
+        "3": {
+          "n": 13,
+          "correct": 8,
+          "timeout": 3,
+          "loop": 6,
+          "accuracy_pct": 61.54
+        },
+        "4": {
+          "n": 16,
+          "correct": 5,
+          "timeout": 3,
+          "loop": 10,
+          "accuracy_pct": 31.25
+        },
+        "2": {
+          "n": 12,
+          "correct": 8,
+          "timeout": 1,
+          "loop": 3,
+          "accuracy_pct": 66.67
+        },
+        "1": {
+          "n": 6,
+          "correct": 4,
+          "timeout": 2,
+          "loop": 1,
+          "accuracy_pct": 66.67
+        }
+      }
+    },
+    {
+      "alpha": 6.0,
+      "changed_params": 131072,
+      "pct_total": 0.01537,
+      "tag": "post_vwait_a6.0",
+      "num_problems": 64,
+      "correct": 26,
+      "accuracy_pct": 40.62,
+      "boxed_rate_pct": 68.75,
+      "timeout_rate_pct": 32.81,
+      "loop_rate_pct": 48.44,
+      "think_close_rate_pct": 68.75,
+      "mean_gen_tokens": 2493.8,
+      "total_gen_tokens": 159604,
+      "wall_sec": 1842.02,
+      "tok_per_sec": 86.6,
+      "max_new_tokens": 4096,
+      "batch_size": 16,
+      "enable_thinking": true,
+      "do_sample": true,
+      "temperature": 0.6,
+      "jsonl_path": "E:\\wsp-rtx5060\\outputs\\phase4_extensions\\tbv2_post_vwait_a6.0_s64.jsonl",
+      "by_level": {
+        "5": {
+          "n": 17,
+          "correct": 3,
+          "timeout": 7,
+          "loop": 11,
+          "accuracy_pct": 17.65
+        },
+        "3": {
+          "n": 13,
+          "correct": 8,
+          "timeout": 4,
+          "loop": 6,
+          "accuracy_pct": 61.54
+        },
+        "4": {
+          "n": 16,
+          "correct": 3,
+          "timeout": 7,
+          "loop": 9,
+          "accuracy_pct": 18.75
+        },
+        "2": {
+          "n": 12,
+          "correct": 7,
+          "timeout": 3,
+          "loop": 5,
+          "accuracy_pct": 58.33
+        },
+        "1": {
+          "n": 6,
+          "correct": 5,
+          "timeout": 0,
+          "loop": 0,
+          "accuracy_pct": 83.33
+        }
+      }
+    }
+  ]
+}

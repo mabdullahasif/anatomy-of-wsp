@@ -1,0 +1,25 @@
+{
+  "os": "Windows",
+  "os_release": "11",
+  "python": "3.14.3",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "backend": "pytorch_fallback",
+  "has_causal_conv1d": false,
+  "has_flash_linear_attention": false,
+  "has_triton": false,
+  "load_sec": 12.62,
+  "load_vram_mb": 1627.0,
+  "decode_bs16_p128_g128": {
+    "wall_sec": 43.276,
+    "tokens_generated": 2048,
+    "tok_per_sec": 47.3,
+    "peak_vram_mb": 2257.8
+  },
+  "train_bs2_L2304_chunk512": {
+    "sec_per_step": 9.416,
+    "tok_per_sec": 489.4,
+    "peak_vram_mb": 3468.6,
+    "sample_loss": 9.9559
+  }
+}
